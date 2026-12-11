@@ -10,12 +10,13 @@ TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID")
 EMAIL_TO = os.environ.get("EMAIL_TO", "jayatheertharanganathan@gmail.com")
 
-ROLES = ["Data Analyst", "BI Analyst", "Product Analyst", "Power BI Developer"]
+ROLES = ["Data Analyst", "BI Analyst", "Reporting Analyst", "Research Analyst", "Product Analyst",
+         "Power BI Developer", "Power BI Analyst", "Junior Data Analyst"]
 CITIES = ["Bengaluru", "Chennai"]
 THRESHOLD = int(os.environ.get("THRESHOLD", 65))
 MAX_EXP_MONTHS = 36          # skip roles demanding more than 3 years
 EXCLUDE_TITLE = re.compile(r"\b(senior|sr\.?|lead|manager|head|principal|director|architect)\b", re.I)
-TARGET_TITLE = re.compile(r"(data analyst|bi analyst|business intelligence|product analyst|power ?bi|reporting analyst|analytics)", re.I)
+TARGET_TITLE = re.compile(r"(data analyst|bi analyst|business intelligence|product analyst|power ?bi|reporting analyst|research analyst|mis analyst|analytics)", re.I)
 CORE = {"SQL": r"\bsql\b|mysql|postgres", "Power BI": r"power ?bi", "Python": r"\bpython\b|pandas", "Excel": r"\bexcel\b"}
 EXTRA = {"DAX": r"\bdax\b", "Power Query": r"power query", "Pandas": r"pandas", "ETL": r"\betl\b",
          "KPI": r"\bkpis?\b", "Dashboards": r"dashboard", "Data cleaning": r"data (cleaning|cleansing|validation)",
@@ -148,16 +149,24 @@ def main():
     seen = set(load("seen.json", []))
     store = {j["id"]: j for j in load("jobs.json", [])}
     new_matches = []
+    from collections import Counter
+    stats = Counter()
     for role in ROLES:
         for city in CITIES:
-            for j in fetch(f"{role} jobs in {city}, India") + fetch_adzuna(role, city):
+            batches = [("jsearch", fetch(f"{role} jobs in {city}, India")), ("adzuna", fetch_adzuna(role, city))]
+            for src, batch in batches:
+              for j in batch:
+                stats[src + "_fetched"] += 1
                 jid = j.get("job_id")
                 ts = posted_ts(j)
                 if not jid or (ts and NOW - ts > 86400):
+                    stats[src + "_too_old"] += 1
                     continue
                 res = score(j)
                 if not res:
+                    stats[src + "_filtered_out"] += 1   # remote / senior title / outside cities / >3 yrs
                     continue
+                stats[src + "_kept"] += 1
                 s, skills = res
                 rec = {"id": jid, "title": j.get("job_title"), "company": j.get("employer_name"),
                        "city": j.get("job_city"), "source": j.get("job_publisher"),
@@ -172,6 +181,7 @@ def main():
                     new_matches.append(rec)
             time.sleep(1)
 
+    print("stats:", dict(stats))
     new_matches.sort(key=lambda m: m["posted"], reverse=True)   # newest first
     if new_matches:
         lines = [f"{m['score']}% | {m['title']} @ {m['company']} ({m['city']}) via {m['source']}\n{m['link']}" for m in new_matches]
