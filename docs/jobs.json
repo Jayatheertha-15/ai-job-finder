@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "id": "adz-5998125029",
+  "title": "DE&A - Core - Advanced Data Engineering - Data Testing",
+  "company": "Zensar Technologies",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/5998125029?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1796941448,
+  "score": 45,
+  "skills": [
+   "SQL",
+   "Power BI",
+   "ETL",
+   "Data cleaning"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Description Job Overview We are seeking a highly skilled Test Analyst with strong expertise in Data Validation, ETL/Data Pipeline Testing, Regression Testing, End-to-End (E2E) Testing, and Business UAT. The ideal candidate will be responsible for validating complex data integrations, ensuring data quality and accuracy across reporting platforms, and supporting business stakeholders during UAT cycles. The role requires hands-on experience in SQL-based testing, Power BI report validation, data re\u2026"
+ },
+ {
+  "id": "adz-5998119869",
+  "title": "GIS Analyst - Data Solutions",
+  "company": "Azira",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/5998119869?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1796941370,
+  "score": 47,
+  "skills": [
+   "SQL",
+   "Python"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Why This Role Matters This role will contribute to building and maintaining high-quality geospatial data that supports Azira\u2019s Places and Geospatial Data products. The work involves processing large-scale geospatial datasets, building reliable data pipelines, and ensuring the accuracy and usability of location-based data for production use. The role will also contribute to improving how geospatial data is extracted, processed, and analyzed using GIS tools, Python, PySpark, SQL, and AWS. What yo\u2026"
+ }
+]
