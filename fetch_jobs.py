@@ -1,7 +1,10 @@
 """Scan JSearch for relevant jobs, score against resume, alert via Telegram + email."""
 import os, re, json, time, requests
+from datetime import datetime
 
-KEY = os.environ["RAPIDAPI_KEY"]
+KEY = os.environ.get("RAPIDAPI_KEY")
+ADZ_ID = os.environ.get("ADZUNA_APP_ID")
+ADZ_KEY = os.environ.get("ADZUNA_APP_KEY")
 RESEND_KEY = os.environ.get("RESEND_API_KEY")
 TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID")
@@ -37,6 +40,8 @@ def save(name, data):
 
 
 def fetch(query):
+    if not KEY:
+        return []
     r = requests.get(
         "https://jsearch.p.rapidapi.com/search",
         headers={"X-RapidAPI-Key": KEY, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"},
@@ -47,6 +52,44 @@ def fetch(query):
         print(f"[warn] {query!r}: HTTP {r.status_code} {r.text[:120]}")
         return []
     return r.json().get("data") or []
+
+
+def fetch_adzuna(role, city):
+    """Adzuna India results, converted to the same shape as JSearch jobs."""
+    if not (ADZ_ID and ADZ_KEY):
+        return []
+    where = "Bangalore" if city.lower().startswith("beng") else city
+    r = requests.get("https://api.adzuna.com/v1/api/jobs/in/search/1",
+                     params={"app_id": ADZ_ID, "app_key": ADZ_KEY, "what": role, "where": where,
+                             "max_days_old": 1, "sort_by": "date", "results_per_page": 30,
+                             "content-type": "application/json"}, timeout=40)
+    if r.status_code != 200:
+        print(f"[warn] adzuna {role!r}/{city}: HTTP {r.status_code} {r.text[:120]}")
+        return []
+    out = []
+    for a in r.json().get("results") or []:
+        try:
+            ts = int(datetime.fromisoformat(a["created"].replace("Z", "+00:00")).timestamp())
+        except Exception:
+            ts = 0
+        est = str(a.get("salary_is_predicted")) == "1"
+        out.append({
+            "job_id": "adz-" + str(a.get("id")),
+            "job_title": re.sub(r"<[^>]+>", "", a.get("title") or ""),
+            "employer_name": (a.get("company") or {}).get("display_name"),
+            "job_city": (a.get("location") or {}).get("display_name"),
+            "job_state": "",
+            "job_description": re.sub(r"<[^>]+>", "", a.get("description") or ""),
+            "job_apply_link": a.get("redirect_url"),
+            "job_posted_at_timestamp": ts,
+            "job_publisher": "Adzuna",
+            "job_is_remote": False,
+            "job_employment_type": a.get("contract_time") or "",
+            "job_min_salary": None if est else a.get("salary_min"),
+            "job_max_salary": None if est else a.get("salary_max"),
+            "job_salary_currency": "INR", "job_salary_period": "year",
+        })
+    return out
 
 
 def score(j):
@@ -102,7 +145,7 @@ def main():
     new_matches = []
     for role in ROLES:
         for city in CITIES:
-            for j in fetch(f"{role} jobs in {city}, India"):
+            for j in fetch(f"{role} jobs in {city}, India") + fetch_adzuna(role, city):
                 jid = j.get("job_id")
                 ts = posted_ts(j)
                 if not jid or (ts and NOW - ts > 86400):
