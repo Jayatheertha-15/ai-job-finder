@@ -12,7 +12,7 @@ EMAIL_TO = os.environ.get("EMAIL_TO", "jayatheertharanganathan@gmail.com")
 
 ROLES = ["Data Analyst", "BI Analyst", "Product Analyst", "Power BI Developer"]
 CITIES = ["Bengaluru", "Chennai"]
-THRESHOLD = 65
+THRESHOLD = int(os.environ.get("THRESHOLD", 65))
 MAX_EXP_MONTHS = 36          # skip roles demanding more than 3 years
 EXCLUDE_TITLE = re.compile(r"\b(senior|sr\.?|lead|manager|head|principal|director|architect)\b", re.I)
 TARGET_TITLE = re.compile(r"(data analyst|bi analyst|business intelligence|product analyst|power ?bi|reporting analyst|analytics)", re.I)
@@ -124,9 +124,14 @@ def posted_ts(j):
 
 
 def telegram(text):
+    ok = True
     for i in range(0, len(text), 3900):
-        requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
-                      json={"chat_id": TG_CHAT, "text": text[i:i + 3900], "disable_web_page_preview": True}, timeout=30)
+        r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
+                          json={"chat_id": TG_CHAT, "text": text[i:i + 3900], "disable_web_page_preview": True}, timeout=30)
+        if r.status_code >= 300:
+            print("[warn] telegram:", r.status_code, r.text[:150])
+            ok = False
+    return ok
 
 
 def email(subject, html):
@@ -172,7 +177,7 @@ def main():
         lines = [f"{m['score']}% | {m['title']} @ {m['company']} ({m['city']}) via {m['source']}\n{m['link']}" for m in new_matches]
         sent = False
         if TG_TOKEN and TG_CHAT:
-            telegram(f"{len(new_matches)} new job match(es)\n\n" + "\n\n".join(lines)); sent = True
+            sent = telegram(f"{len(new_matches)} new job match(es)\n\n" + "\n\n".join(lines))
         if RESEND_KEY:
             rows = "".join(f"<p><b>{m['score']}%</b> – <a href='{m['link']}'>{m['title']}</a> at {m['company']} ({m['city']}, {m['source']})<br>"
                            f"<small>Matched: {', '.join(m['skills'])}</small></p>" for m in new_matches)
