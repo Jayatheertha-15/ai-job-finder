@@ -295,7 +295,7 @@ function render(){
         </div>
       </div>
       <div class="side"><div class="ring ${cls(j.score)}" style="--p:${j.score}" title="Match score"><span>${j.score}</span></div><div class="mlabel">match</div></div>
-    </article>`}).join("")||`<div class="empty"><b>No jobs match these filters</b>${F.tab==="all"?"Lower the minimum match or clear the filters to see more.":"Nothing here yet. Use Save or Mark applied on any job."}</div>`;
+    </article>`}).join("")||`<div class="empty"><b>No jobs match these filters</b>${F.tab==="all"?'Lower the minimum match or clear the filters to see more.<br><br><button class="btn primary" data-q="40">Show all matches (score 40+)</button>':"Nothing here yet. Use Save or Mark applied on any job."}</div>`;
   $("more").hidden=rows.length<=shown;
 }
 
@@ -337,7 +337,7 @@ $("savesearch").onclick=()=>{
 };
 
 /* controls */
-$("apply").onclick=commit;$("go").onclick=()=>{commit();$("list").scrollIntoView({behavior:"smooth"})};
+$("apply").onclick=commit;$("go").onclick=()=>{commit();toast(filtered().length+" job(s) found out of "+jobs.length+" scanned");$("list").scrollIntoView({behavior:"smooth"})};
 $("q").onkeydown=e=>{if(e.key==="Enter")$("go").click()};
 $("cityq").onchange=e=>{document.querySelectorAll('input[data-g="cities"]').forEach(i=>i.checked=i.value===e.target.value)};
 $("min").oninput=e=>$("minN").value=e.target.value;
