@@ -43,16 +43,21 @@ def save(name, data):
 def fetch(query):
     if not KEY:
         return []
-    r = requests.get(
-        "https://jsearch.p.rapidapi.com/search",
-        headers={"X-RapidAPI-Key": KEY, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"},
-        params={"query": query, "page": "1", "num_pages": "1", "country": "in", "date_posted": "today"},
-        timeout=40,
-    )
-    if r.status_code != 200:
-        print(f"[warn] {query!r}: HTTP {r.status_code} {r.text[:120]}")
-        return []
-    return r.json().get("data") or []
+    headers = {"X-RapidAPI-Key": KEY, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"}
+    params = {"query": query, "num_pages": "1", "country": "in", "date_posted": "today"}
+    for path in ("/search-v2", "/search"):          # JSearch's newer endpoint first, old one as fallback
+        r = requests.get("https://jsearch.p.rapidapi.com" + path, headers=headers, params=params, timeout=40)
+        if r.status_code == 404:
+            continue
+        if r.status_code != 200:
+            print(f"[warn] jsearch {query!r}: HTTP {r.status_code} {r.text[:120]}")
+            return []
+        data = r.json().get("data") or []
+        if isinstance(data, dict):                   # tolerate a nested response shape
+            data = data.get("jobs") or data.get("results") or []
+        return data
+    print(f"[warn] jsearch {query!r}: both /search-v2 and /search returned 404")
+    return []
 
 
 def fetch_adzuna(role, city):
@@ -106,6 +111,8 @@ def score(j):
     core = [k for k, p in CORE.items() if re.search(p, text)]
     extra = [k for k, p in EXTRA.items() if re.search(p, text)]
     skills = 40 * len(core) / len(CORE) + 20 * min(len(extra), 5) / 5            # max 60
+    if j.get("job_publisher") == "Adzuna":                                      # Adzuna sends only a short snippet
+        skills = min(60, skills * 1.5)
     t = 20 if TARGET_TITLE.search(title) else (10 if "analyst" in title.lower() else 0)  # max 20
     e = 10 if months is not None else 7                                           # max 10
     loc = 10                                                                      # city matched above
@@ -175,7 +182,7 @@ def main():
                        "exp": (j.get("job_required_experience") or {}).get("required_experience_in_months"),
                        "salary": salary(j), "logo": j.get("employer_logo"),
                        "desc": re.sub(r"\s+", " ", j.get("job_description") or "")[:700]}
-                if s >= 40:
+                if s >= 30:
                     store[jid] = rec
                 if s >= THRESHOLD and jid not in seen and jid not in {m["id"] for m in new_matches}:
                     new_matches.append(rec)
