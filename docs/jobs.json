@@ -1,5 +1,110 @@
 [
  {
+  "id": "adz-6010058487",
+  "title": "Data Analyst",
+  "company": "Acme Services Private Limited",
+  "city": "Richmond Town, Bangalore",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797640331,
+  "score": 79,
+  "skills": [
+   "SQL",
+   "Python",
+   "ETL",
+   "Data cleaning"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "INR 1,900,000 - 2,000,000 / year",
+  "logo": null,
+  "desc": "Job Description: Develop, maintain, and monitor data pipelines using Python and SQL. Perform ETL/ELT operations, including data extraction, transformation, and loading. Integrate data from multiple sources into databases and cloud platforms. Perform data cleansing, validation, and quality checks. Write and optimize SQL queries for efficient data processing. Monitor data workflows, identify failures, and troubleshoot pipeline issues. Automate repetitive data processing tasks using Python scripts\u2026"
+ },
+ {
+  "id": "adz-6009980743",
+  "title": "Data Analyst-IDI",
+  "company": "Sattva Consulting",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009980743?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797633552,
+  "score": 43,
+  "skills": [
+   "Dashboards"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Position: Data Analyst - IDI Location: Bengaluru/ Delhi About India Data Insights (IDI) India Data Insights (IDI) is Sattva\u2019s public-good initiative that enables social sector decision-makers to leverage high-quality public data for informed action. By curating, cleaning, and contextualising large-scale datasets\u2014from health and education to livelihoods, climate, gender, and CSR\u2014IDI provides actionable intelligence through dashboards, briefs, and analytical tools. IDI also anchors the CSR Centre\u2026"
+ },
+ {
+  "id": "adz-6009976687",
+  "title": "Data Analyst",
+  "company": "Cisco",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009976687?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797633289,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Meet the Team Enterprise Data Foundation telemetry, as part of Cisco's telemetry data offerings, enables enhanced visibility of data for product adoption, up sale and cross sell across Cisco's enterprise portfolio. It collects and streams telemetry data from various Cisco products, such as Catalyst Center, Cisco Firewall, WebEx, Data Center product to name a few to provide insights into device performance, usage, and potential risks. This telemetry data helps customers and Cisco proactively ide\u2026"
+ },
+ {
+  "id": "adz-6009971126",
+  "title": "Data Analytics 4",
+  "company": "U.S. Bank",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009971126?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797632972,
+  "score": 52,
+  "skills": [
+   "Excel"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At U.S. Bancorp India, we\u2019re on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at\u2014all from Day One. Job Description Job Description Roles and Responsibilities: Design, develop, deploy, and supp\u2026"
+ },
+ {
+  "id": "adz-6009951163",
+  "title": "Fixed Assets Accounting & Reporting Analyst",
+  "company": "ABB",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009951163?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797632145,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At ABB, we help industries run leaner and cleaner\u2014and every person here makes that happen. You\u2019ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This Position reports to: Junior Fixed Assets Team Lead - GA Your role and responsibilities (Mandatory) You will be working as Fixed Assets Analyst and will be reporting to Team Lead \u2013 Fixed Assets and will be a part of Bangalore, India. In this role you will be primarily r\u2026"
+ },
+ {
+  "id": "adz-6009947762",
+  "title": "Data Analyst 3",
+  "company": "Amadeus",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009947762?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797632062,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Title Data Analyst 3 Diversity & Inclusion Amadeus aspires to be a leader in Diversity and Inclusion in the tech industry, enabling every employee to reach their full potential by fostering a culture of belonging and fair treatment, attracting the best talent from all backgrounds, and as a role model for an inclusive employee experience. Amadeus is an equal opportunity employer and committed to an accessible recruitment process. All qualified applicants will receive consideration for employ\u2026"
+ },
+ {
   "id": "bGlua2VkaW46NDUwMjQ4ODQ3OA",
   "title": "DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai)",
   "company": "Husky Technologies",
@@ -8664,86 +8769,5 @@
   "salary": "",
   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFXbWOxJjor2g/company-logo_100_100/B4EZ8c1XjfKQAI-/0/1782895180232/dhl_logo?e=2147483647&v=beta&t=-VpWNulsJ0lgPWbA6MkgRr60YYPmmUQfgdFsy66KKBY",
   "desc": "Your IT Future, Delivered. Project Analyst With a global team of 5600+ IT professionals, DHL IT Services connects people and keeps the global economy running by continuously innovating and creating sustainable digital solutions. We work beyond global borders and push boundaries across all dimensions of logistics. You can leave your mark shaping the technology backbone of the biggest logistics company of the world. All our locations have earned the #GreatPlaceToWork certification, reflecting our commitment to exceptional employee experience. Digitalization. Simply delivered. At DHL IT Services, we are passionate about enabling reliable and secure cloud delivery. Our Secure Public Cloud Servic"
- },
- {
-  "id": "cXRXbTRrbUZGcmVvbFEtTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGczVDNwdVgyaGxaaTFOU0c5RGNYbDNiamt3TkhCTVpGUkVSazVDY0VjM1RWcGljV2RUZUdKeldIaGpTR2hPUlVZMlNIbzVjblZUWXpsRWN6bGphVGRxU2poRmVGRnhaVk5ZY21saFVWOUtiMjVNZFZkbVZVNVpVRTl4ZUY5V1EzVkxUVXRXZDNKNGFVd3hja0ZKVkd4YVFuRmhORFpyTmtaeGFrMVRabXhsVG01UlRESVNGMUZsT0dOaFgzbEpSV1ZmWlhBNE5GQTVZVTlwWjFFd0dpSkJTRTR3UlRkSVVuQXlVMlpUVDJab1l6bG1SRXBqUTBWb2JrMUpYME5RUW5CMzpmYTM1OTA4Yg",
-  "title": "L3 Support Engineer - TM1 + Cognos",
-  "company": "Tiger Analytics",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/l3-support-engineer-tm1-%2B-cognos-at-tiger-analytics-4501507019",
-  "posted": 1797008400,
-  "score": 35,
-  "skills": [
-   "SQL",
-   "ETL",
-   "Dashboards"
-  ],
-  "type": "",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoRzQWtK0Z4k5YngUou7PLJ2vqW-QA7-QnzUEI&s=0",
-  "desc": "\u2022 7 to 10 years of hands-on technical experience in Enterprise Analytics (IBM Planning Analytics/TM1 and IBM Cognos), Java engineering, and L2/L3 production support. \u2022 Hands-on experience designing, developing, and supporting IBM Planning Analytics (TM1), including cubes, dimensions, rules, feeders, TurboIntegrator (TI) processes, and chores. \u2022 Experience creating and supporting IBM Cognos Analytics reports, dashboards, packages, and scheduled jobs. \u2022 Experience building and optimizing end-to-end ETL workflows using IBM DataStage. \u2022 Strong proficiency in Java, JDK, SDK, and the Spring Framework, including experience with Spring/JDK version upgrades and OSJ application deployments. \u2022 Strong S"
- },
- {
-  "id": "cXRXbTRrbUZGcmVvbFEtTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWh6WjFKeGR6ZHBTbFJVVkRCSGJuWkdUMmwzVUdSeWRIaGhPWGRoYWtOQ2VIaFdjMWg1VUU1WGFIVlFlVzFtVFU1RVFtb3ROa3BwYTNkbGJUZDNjVVl5V25Cbk5YbzNPVjlLUkhoRVFYbzFjM0Z4YW1GNFVFMXNNMFJIVkRsUFUzWTRiVzlTYjBsNlowVktReTB5TjJGWVF6ZzVPVXBZVFcxNFdWRjZiVWhGTjBScVZuUVNGMWt0T0dOaE5XRlVTalZRUlRWUFZWQnpOSEp6Y1ZGbkdpSkJTRTR3UlRkR2VtY3pjRkE1T1RSWlJUVkphbVpLWkVGQlJtSlVNRmRLY2xwUjpmYTM1OTA4Yg",
-  "title": "L3 Support Engineer - TM1 + Cognos",
-  "company": "Tiger Analytics",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/l3-support-engineer-tm1-%2B-cognos-at-tiger-analytics-4501507019",
-  "posted": 1797008400,
-  "score": 35,
-  "skills": [
-   "SQL",
-   "ETL",
-   "Dashboards"
-  ],
-  "type": "",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoRzQWtK0Z4k5YngUou7PLJ2vqW-QA7-QnzUEI&s=0",
-  "desc": "\u2022 7 to 10 years of hands-on technical experience in Enterprise Analytics (IBM Planning Analytics/TM1 and IBM Cognos), Java engineering, and L2/L3 production support. \u2022 Hands-on experience designing, developing, and supporting IBM Planning Analytics (TM1), including cubes, dimensions, rules, feeders, TurboIntegrator (TI) processes, and chores. \u2022 Experience creating and supporting IBM Cognos Analytics reports, dashboards, packages, and scheduled jobs. \u2022 Experience building and optimizing end-to-end ETL workflows using IBM DataStage. \u2022 Strong proficiency in Java, JDK, SDK, and the Spring Framework, including experience with Spring/JDK version upgrades and OSJ application deployments. \u2022 Strong S"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDE2OTY0MQ",
-  "title": "Python Developer",
-  "company": "Citi",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/python-developer-at-citi-4500169641",
-  "posted": 1797008400,
-  "score": 37,
-  "skills": [
-   "SQL",
-   "Python"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFgF4xtqyXBcg/company-logo_100_100/company-logo_100_100/0/1719257286385/citi_logo?e=2147483647&v=beta&t=E0LjmXX_MaMB3pwg6W_ragjyCPSpChEG51ham_xSNVc",
-  "desc": "The Applications Development Programmer Analyst is an intermediate level position responsible for participation in the establishment and implementation of new or revised application systems and programs in coordination with the Technology team. The overall objective of this role is to contribute to applications systems analysis and programming activities. Responsibilities: Utilize knowledge of applications development procedures and concepts, and basic knowledge of other technical areas to identify and define necessary system enhancements Identify and analyze issues, make recommendations, and implement solutions Utilize knowledge of business processes, system processes, and industry standard"
- },
- {
-  "id": "bGlua2VkaW46NDQ5OTE1OTk5Nw",
-  "title": "Analyst, IT",
-  "company": "Baxter International Inc.",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/analyst-it-at-baxter-international-inc-4499159997",
-  "posted": 1797004800,
-  "score": 59,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Power Query",
-   "KPI",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQHdNB4ekluoIw/company-logo_100_100/B56Zi.rLWuHQAY-/0/1755545647131/baxter_healthcare_logo?e=2147483647&v=beta&t=59v3RGAPqjncnYzUpxoUgqSXdDP2Uu-vcBnE-wnac0E",
-  "desc": "This is where your work makes a difference. At Baxter, we believe every person\u2014regardless of who they are or where they are from\u2014deserves a chance to live a healthy life. It was our founding belief in 1931 and continues to be our guiding principle. We are redefining healthcare delivery to make a greater impact today, tomorrow, and beyond. Our Baxter colleagues are united by our Mission to Save and Sustain Lives. Together, our community is driven by a culture of courage, trust, and collaboration. Every individual is empowered to take ownership and make a meaningful impact. We strive for efficient and effective operations, and we hold each other accountable for delivering exceptional results. "
  }
 ]
