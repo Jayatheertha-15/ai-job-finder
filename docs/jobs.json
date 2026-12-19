@@ -105,6 +105,93 @@
   "desc": "Job Title Data Analyst 3 Diversity & Inclusion Amadeus aspires to be a leader in Diversity and Inclusion in the tech industry, enabling every employee to reach their full potential by fostering a culture of belonging and fair treatment, attracting the best talent from all backgrounds, and as a role model for an inclusive employee experience. Amadeus is an equal opportunity employer and committed to an accessible recruitment process. All qualified applicants will receive consideration for employ\u2026"
  },
  {
+  "id": "adz-6009872089",
+  "title": "Data Analyst Intern",
+  "company": "MTAB Technology Center P Ltd",
+  "city": "Jafferkhanpet, Chennai",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009872089?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797627642,
+  "score": 37,
+  "skills": [],
+  "type": "Part Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "This is a remote position. Attention: It's mandatory to Click Here and Apply Are you eager to kickstart your career in data analysis? Apply for the Abhyaz Internships at MTC! We are seeking analytical and dynamic individuals who are passionate about working with data and making informed decisions. If you have a keen eye for detail and enjoy working with complex datasets, then this internship is perfect for you. Core Functional Responsibilities: Understand the business scenario Work with heads o\u2026"
+ },
+ {
+  "id": "adz-6009336815",
+  "title": "Data Analyst",
+  "company": "Veralto",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009336815?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797598256,
+  "score": 58,
+  "skills": [
+   "Power BI",
+   "Dashboards"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Location: India Function: Product Management Reports To: Sr Director, Cloud Platform Are you Interested in using data to help shape product and business decisions? Passionate about turning complex data into clear insights and intuitive Power BI dashboards? Curious about how customers use products and excited to uncover trends, patterns, and opportunities in the data? If so, we'd love to meet you. Why Esko? Esko, part of Veralto (NYSE: VLTO), is the global leader in packaging and product life\u2026"
+ },
+ {
+  "id": "adz-6009336807",
+  "title": "Data Analytics 4",
+  "company": "U.S. Bank",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009336807?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797598256,
+  "score": 52,
+  "skills": [
+   "Excel"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One. Job Description Job Description Roles and Responsibilities: Design, develop, deploy, and supp\u2026"
+ },
+ {
+  "id": "adz-6009335734",
+  "title": "Junior Data Analyst - INTL India",
+  "company": "Insight Global",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009335734?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797598143,
+  "score": 52,
+  "skills": [
+   "SQL"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description Insight Global is seeking a Data Analyst to join the Global Commercial Platforms team at one of our leading life sciences clients. The successful candidate will be responsible for supporting master data management, data quality and operational improvement initiatives through hands-on data analysis, cleansing and maintenance. On a day-to-day basis, they will independently query data using SQL within AWS Redshift, run exception reports, investigate discrepancies and identify recor\u2026"
+ },
+ {
+  "id": "adz-6009334199",
+  "title": "Data Analyst",
+  "company": "Cisco",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6009334199?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797598068,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Meet the Team Enterprise Data Foundation telemetry, as part of Cisco's telemetry data offerings, enables enhanced visibility of data for product adoption, up sale and cross sell across Cisco's enterprise portfolio. It collects and streams telemetry data from various Cisco products, such as Catalyst Center, Cisco Firewall, WebEx, Data Center product to name a few to provide insights into device performance, usage, and potential risks. This telemetry data helps customers and Cisco proactively ide\u2026"
+ },
+ {
   "id": "bGlua2VkaW46NDUwMjQ4ODQ3OA",
   "title": "DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai)",
   "company": "Husky Technologies",
@@ -8442,171 +8529,5 @@
   "salary": "",
   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGbgOvn2002Gw/company-logo_100_100/B56Zl31VPfHQAQ-/0/1758652093991/scoutit_in_logo?e=2147483647&v=beta&t=dCA8DUthfJpCcZnA5TI0DZwlcXQ4SKkeic2EoHjTy5g",
   "desc": "We're looking for Business Analysts! Responsibilities Support business analysis and domain consulting activities for Energy, Oil & Gas projects. Assist in gathering, analyzing, and documenting business and functional requirements. Support subsurface and drilling data management activities, including data collection, validation, quality checks, loading, migration, and reporting. Work with data related to wells, drilling operations, production, reservoirs, and other upstream business processes. Assist project teams in analyzing business processes and identifying opportunities for improvement or automation. Prepare business requirement documents, process flows, functional specifications, report"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDU2MjA5MA",
-  "title": "Associate - Analytics Solutions (Consumer and Business Banking Product Controllers)",
-  "company": "Archer",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/associate-analytics-solutions-consumer-and-business-banking-product-controllers-at-archer-4500562090",
-  "posted": 1797058800,
-  "score": 65,
-  "skills": [
-   "SQL",
-   "Python",
-   "KPI",
-   "Dashboards"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM",
-  "desc": "Archer is collaborating with J.P. Morgan to connect them with exceptional professionals for this role. Job Description Join a Data & Analytics team supporting Product Controllers, delivering data-driven automation, analytics, and visualization solutions that improve reporting efficiency, transparency, and control outcomes. You will partner closely with Finance, Business, and Technology stakeholders to define requirements and deliver scalable insights. You will build and deploy Alteryx workflows and Tableau dashboards and use SQL and Python to curate high-quality datasets on Snowflake and Databricks. You will apply strong governance and project execution discipline using Jira to manage priori"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDU0NjY1OQ",
-  "title": "Analytics Practitioner (Generative AI, 5-7 yrs)",
-  "company": "Archer",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/analytics-practitioner-generative-ai-5-7-yrs-at-archer-4500546659",
-  "posted": 1797058800,
-  "score": 41,
-  "skills": [
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF-GCMi0fraoQ/company-logo_100_100/B4EaGbJDjgIYAI-/0/1793604205004/meet_archer_logo?e=2147483647&v=beta&t=Bacif0ksIUGES5R-WLoh0GBh7ad1NGirjFgA3yEnCIM",
-  "desc": "Archer is collaborating with Accenture to connect them with exceptional professionals for this role. Project Role Analytics Practitioner Project Role Description Develop business insights using predictive statistical modeling activities. Use analytical tools and techniques to generate and improve decision-making by modeling client, market, and key performance data. Must Have Skills Generative AI Good To Have Skills NA Minimum 7.5 Year(s) Of Experience Is Required Educational Qualification : 15 years full time education Summary As an Analytics Practitioner, a typical day involves developing valuable business insights through the application of predictive statistical modeling. The role require"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDU1NTE5OA",
-  "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4500555198",
-  "posted": 1797051600,
-  "score": 75,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "ETL",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai Id: 21211 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art technology and i"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDU1MjMyMw",
-  "title": "DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai)",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/dst-business-analyst-and-business-intelligence-developer-husky-guindy-chennai-at-husky-technologies-4500552323",
-  "posted": 1797051600,
-  "score": 73,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "DAX",
-   "Dashboards",
-   "Data modeling",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai) Id: 21660 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art tech"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTU5MjI3Nw",
-  "title": "Data Analyst",
-  "company": "Target in India",
-  "city": "Bengaluru East",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-at-target-in-india-4501592277",
-  "posted": 1797051600,
-  "score": 65,
-  "skills": [
-   "SQL",
-   "Python",
-   "Dashboards",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQG3C2X8K07O9w/company-logo_100_100/B56aHiphRGH0AI-/0/1794803897626?e=2147483647&v=beta&t=fEQhYQkCQCXOn1biuzVmeQijLdpGILqg3HCaax7Q2JM",
-  "desc": "About The Role Join the Data Analytics (DA) team at TII across domains such as Marketing and Digital, Merchandising, Supply Chain and Logistics, Store Operations, Finance and more. Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You\u2019ll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics to solve real-world problems. This role combines technical expertise with business understanding to uncover and communicate actionable insights using cutting-edge statistical and analytical techniques. Behind one of the world\u2019s best loved brands is a uniquely capable and brilliant team of "
- },
- {
-  "id": "bGlua2VkaW46NDQ5OTU0MzAzOA",
-  "title": "Data Science Coach",
-  "company": "Imarticus Learning Pvt Ltd",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-science-coach-at-imarticus-learning-pvt-ltd-4499543038",
-  "posted": 1797051600,
-  "score": 61,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "Excel",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQE7DV3FilfmZA/company-logo_100_100/company-logo_100_100/0/1725090193053?e=2147483647&v=beta&t=VTXqSRhzfjekNZaFvJ9H6JzFdv7BsLU3yFLPfk-AYDE",
-  "desc": "Job Title: Jr Data Science Coach Location: Chennai Budget: Upto 9LPA Basic Qualifications: 1-3 years of hands-on experience in Analytics, Data Science and Machine Learning using Excel, SQL, R, Python, Tableau, Power BI etc. to solve business problems Good analytical, problem solving and communication skills Bachelor\u2019s degree in CS/IS/IT or Stats/Maths/Economics (other backgrounds can be considered if rest of the candidature is good) Ability to train on how to manage analytics project lifecycle, statistical concepts, coding, modeling and problem solving on the whole Should be good with Excel, SQL, Python, Tableau, Power BI, Machine Learning and Deep Learning Experience in teaching/training wi"
- },
- {
-  "id": "bGlua2VkaW46NDQ5OTUzMDU2Ng",
-  "title": "Marketing Analyst II",
-  "company": "Thermo Fisher Scientific",
-  "city": "Bengaluru East",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/marketing-analyst-ii-at-thermo-fisher-scientific-4499530566",
-  "posted": 1797051600,
-  "score": 69,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "KPI",
-   "Dashboards",
-   "Data modeling"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQGe2HQP4zwTlA/company-logo_100_100/company-logo_100_100/0/1688649979581/thermo_fisher_scientific_logo?e=2147483647&v=beta&t=iwXfVsVoN3N55AbBLzgcXs3SjpF3H5asLBOKd8LqV3o",
-  "desc": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office As part of the Thermo Fisher Scientific team, you\u2019ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner, and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world\u2019s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer. DESCRIPTION: Join our collaborative team as a Marketing Analyst III, "
- },
- {
-  "id": "adz-6000359934",
-  "title": "Data Analyst Intern",
-  "company": "MTAB Technology Center P Ltd",
-  "city": "Injambakkam, Chennai",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6000359934?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797051431,
-  "score": 37,
-  "skills": [],
-  "type": "Part Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "This is a remote position. Attention: It's mandatory to Click Here and Apply Are you eager to kickstart your career in data analysis? Apply for the Abhyaz Internships at MTC! We are seeking analytical and dynamic individuals who are passionate about working with data and making informed decisions. If you have a keen eye for detail and enjoy working with complex datasets, then this internship is perfect for you. Core Functional Responsibilities: Understand the business scenario Work with heads o\u2026"
  }
 ]
