@@ -68,6 +68,41 @@
   "desc": "Skills: Power Platform Dataverse PowerBI Publishing Solutions Generally navigating and maintaining the Power Platform environment Coding: (Customer has developed a fully integrated Dev, Test and Deploy pipeline using Python and playwright that they\u2019re expecting they can understand and enhance as needed) HTML Javascript Python Playwright Database Ability to effectively navigate data structures and write SQL code. The intent is for them to already be experts in the skillsets below so we can hand \u2026"
  },
  {
+  "id": "adz-6010940066",
+  "title": "Online Researcher & Data Analyst",
+  "company": "Bramwell Business Services Ltd",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6010940066?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797693448,
+  "score": 37,
+  "skills": [],
+  "type": "Part Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "About Us Remote recruitment and operations agency supporting distributed digital communities and research workflows on a contractor basis. Role Overview Looking for a reliable Online Researcher & Data Analyst for part-time remote coordination. Key Responsibilities \u2022 Monitor channels or research sources \u2022 Escalate edge cases \u2022 Report updates clearly Requirements \u2022 Solid written English \u2022 Prior remote or chat/research experience \u2022 Reliable internet Compensation & Terms \u2022 Compensation: $60 USD/mon\u2026"
+ },
+ {
+  "id": "adz-6010764742",
+  "title": "Maconomy Core L2 BO Reporting Analyst",
+  "company": "Kyndryl",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6010764742?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797684604,
+  "score": 58,
+  "skills": [
+   "SQL",
+   "Data modeling"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Your Role: As a Maconomy Core L2 BO Reporting Analyst, you will design, develop, enhance, and support enterprise reporting solutions using SAP BusinessObjects across Maconomy Core and Legacy ERP environments. You will collaborate with Finance stakeholders, Maconomy functional teams, and technical teams to deliver accurate, reliable, and high-performing financial and operational reports. The role combines report development, Universe design, data modelling, SQL optimization, and Level 2 producti\u2026"
+ },
+ {
   "id": "adz-6010763359",
   "title": "Business Intelligence Developer",
   "company": "ContiTech",
@@ -82,6 +117,24 @@
   "salary": "",
   "logo": null,
   "desc": "Company Description Company Description Continental develops pioneering technologies and services for sustainable and connected mobility of people and their goods. Founded in 1871, the technology company offers safe, efficient, intelligent, and affordable solutions for vehicles, machines, traffic and transportation. In 2023, Continental generated sales of 41.4 billion and currently employs around 200,000 people in 56 countries and markets. Guided by the vision of being the customer's first choi\u2026"
+ },
+ {
+  "id": "adz-6010763147",
+  "title": "Data Analyst - SAS and SQL",
+  "company": "Citigroup",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6010763147?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1797684526,
+  "score": 52,
+  "skills": [
+   "SQL"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "The Data/Information Mgt Analyst 2 is a developing professional role. Applies specialty area knowledge in monitoring, assessing, analyzing and/or evaluating processes and data. Identifies policy gaps and formulates policies. Interprets data and makes recommendations. Researches and interprets factual information. Identifies inconsistencies in data or results, defines business issues and formulates recommendations on policies, procedures or practices. Integrates established disciplinary knowledg\u2026"
  },
  {
   "id": "adz-6010058487",
@@ -7622,177 +7675,5 @@
   "salary": "",
   "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGbe1jnGKESDg/company-logo_100_100/B4DaDm.o1WKwAI-/0/1790581575424/alesayi_holding_group_logo?e=2147483647&v=beta&t=cv7rEn8lp9BTKTpm4rjLrbKKdhbdzV2omQoJwUWIif0",
   "desc": "Purpose of the role Analyse, monitor, and conduct due diligence on private equity, private credit, venture capital, and co-investment opportunities across Layers 2 and 3 of the global portfolio. Work directly with the AI Lab\u2019s tools to amplify analytical capacity and contribute to the institutional knowledge base. Key responsibilities Monitor and analyse 10\u201315 PE/VC/credit fund investments: capital call and distribution tracking, NAV analysis, portfolio company updates, IRR computation, and vintage year benchmarking. Conduct due diligence on prospective PE/credit managers: fund strategy analysis, GP track record, team assessment, fund terms analysis, and reference checks. Analyse co-investme"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDU5OTc0NQ",
-  "title": "Data Engineer (Snowflake + Supply Chain domain)",
-  "company": "datavruti",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-engineer-snowflake-%2B-supply-chain-domain-at-datavruti-4500599745",
-  "posted": 1797145200,
-  "score": 63,
-  "skills": [
-   "SQL",
-   "Python",
-   "Excel",
-   "Pandas",
-   "ETL",
-   "KPI",
-   "Data modeling"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQG-Woe40xFL4w/company-logo_100_100/company-logo_100_100/0/1719901549902/datavruti_logo?e=2147483647&v=beta&t=4-uzV19Chz5aDMakoumcrZdWKIgxMym2LHaYRha25FI",
-  "desc": "Hiring for: A US-based, AI-first data solutions company founded by seasoned technology leaders. Role: Data Engineer - Snowflake + Supply Chain domain Positions: 1 Experience: 5 to 8 years Location(s): India Type: Remote / Permanent Salary: Up to INR 35 LPA IMPORTANT: Apply ONLY IF you are comfortable with India night shift - 6:30pm to 3:30am IST Role Overview Our client is looking for an experienced Snowflake Data Engineer with strong expertise in Snowflake development, data integration, and supply chain domain knowledge. The candidate will be responsible for collecting and consolidating data from multiple locally maintained Excel files, establishing data connections and loading the informat"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDkwMjUzNw",
-  "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4500902537",
-  "posted": 1797138000,
-  "score": 75,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "ETL",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai Id: 21211 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art technology and i"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDkwODM1NA",
-  "title": "DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai)",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/dst-business-analyst-and-business-intelligence-developer-husky-guindy-chennai-at-husky-technologies-4500908354",
-  "posted": 1797138000,
-  "score": 73,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "DAX",
-   "Dashboards",
-   "Data modeling",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai) Id: 21660 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art tech"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDkwMzM4MA",
-  "title": "Business Analyst",
-  "company": "Scoutit",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/business-analyst-at-scoutit-4500903380",
-  "posted": 1797138000,
-  "score": 61,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Excel",
-   "Data cleaning"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQGbgOvn2002Gw/company-logo_100_100/B56Zl31VPfHQAQ-/0/1758652093991/scoutit_in_logo?e=2147483647&v=beta&t=dCA8DUthfJpCcZnA5TI0DZwlcXQ4SKkeic2EoHjTy5g",
-  "desc": "We're looking for Business Analysts! Responsibilities Support business analysis and domain consulting activities for Energy, Oil & Gas projects. Assist in gathering, analyzing, and documenting business and functional requirements. Support subsurface and drilling data management activities, including data collection, validation, quality checks, loading, migration, and reporting. Work with data related to wells, drilling operations, production, reservoirs, and other upstream business processes. Assist project teams in analyzing business processes and identifying opportunities for improvement or automation. Prepare business requirement documents, process flows, functional specifications, report"
- },
- {
-  "id": "bGlua2VkaW46NDQ5NDEyMTcyMA",
-  "title": "Data Science Consultant II (Predictive Modeling, ML)",
-  "company": "Blue Yonder",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-science-consultant-ii-predictive-modeling-ml-at-blue-yonder-4494121720",
-  "posted": 1797138000,
-  "score": 55,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "Pandas",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHFqzX7b200Xw/company-logo_100_100/B4EZ7RKCrIKQAI-/0/1781625531298/blueyonder_logo?e=2147483647&v=beta&t=_b_NWmjBf-xmoIL78osSnTOGl2u2SrOxc-_4tXRmj20",
-  "desc": "Scope As a Data Science Consultant, you will be a key player in onboarding clients onto Blue Yonder\u2019s Luminate Planning suite of solutions and providing ongoing support through our Applied Data Science (ADS) offering. Our team currently consists of approximately 50 associates in India, part of a larger global team spanning the US and Germany, and is poised for rapid growth. Strong communication and leadership abilities are essential, as you will mentor junior team members. What You\u2019ll Do Select, build, and optimize classifiers using advanced machine learning techniques. Conduct data mining using cutting-edge methods and tools. Integrate third-party data sources to enhance the company\u2019s datas"
- },
- {
-  "id": "bGlua2VkaW46NDQ5NTQ3NzU1MQ",
-  "title": "Workday System Administrator",
-  "company": "Baker Tilly US",
-  "city": "Bengaluru East",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/workday-system-administrator-at-baker-tilly-us-4495477551",
-  "posted": 1797134400,
-  "score": 35,
-  "skills": [
-   "SQL",
-   "Dashboards",
-   "Data cleaning"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQGff-bszKPKxg/company-logo_100_100/B56Z8EmPdCJoAI-/0/1782488561673/bakertillyus_logo?e=2147483647&v=beta&t=bGGJyEZdKuZ-zvjy-Pzl0FWy_N3Q27bsdVRHEWPLo-E",
-  "desc": "Overview BTVK Advisory is a leading advisory firm whose specialized professionals guide clients through an ever-changing business world, helping them win now and anticipate tomorrow. BTVK Advisory, and its affiliated entities, have operations in North America, South America, Europe, Asia, and Australia. BTVK Advisory\u2019s ultimate parent entity, Baker Tilly US, LLP, is an independent member of Baker Tilly International, a worldwide network of independent accounting and business advisory firms in 141 territories, with 43,000 professionals and a combined worldwide revenue of $5.2 billion. Baker Tilly is an equal opportunity/affirmative action employer. All qualified applicants will receive consid"
- },
- {
-  "id": "bGlua2VkaW46NDUwMDU5NDU3Mw",
-  "title": "RELTIO MDM Developer",
-  "company": "Cittabase Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/reltio-mdm-developer-at-cittabase-solutions-4500594573",
-  "posted": 1797130800,
-  "score": 35,
-  "skills": [
-   "SQL",
-   "ETL",
-   "Dashboards"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C560BAQHHquz1gS2HWA/company-logo_100_100/company-logo_100_100/0/1638169681050/cittabase_solutions_pte_ltd_logo?e=2147483647&v=beta&t=WtHukUPcV9p_DY-0w0KXaSXwoHoXe8lyMvhxUwr0360",
-  "desc": "Responsibilities Assist in the configuration and implementation of the MDM platform and associated components. Support integration of master data across various source and target systems through ETL processes and API connections. Collaborate with MDM technical specialists and developers to ensure successful deployment and integration of MDM solutions. Help troubleshoot and resolve issues related to MDM workflows, data synchronisation and platform performance. Build and maintain monitoring dashboards, alerts, and operational checks for MDM application components. Troubleshoot MDM failures across ingestion, match/merge, cleanse, survivorship, and publishing layers. Collaborate with data engine"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTc0MjU0OQ",
-  "title": "Business Analyst Support, IES Titan",
-  "company": "Amazon",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/business-analyst-support-ies-titan-at-amazon-4501742549",
-  "posted": 1797123600,
-  "score": 51,
-  "skills": [
-   "SQL",
-   "Excel",
-   "ETL"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQGDLy4STCnHbg/company-logo_100_100/B56ZnZxDipI0AQ-/0/1760295142304/amazon_logo?e=2147483647&v=beta&t=qIUP7OofXIuuuVACb5ToeWH9PHXrPYsS8jsTZ3Q0sUg",
-  "desc": "Description Are you customer obsessed, flexible, smart and analytical, strategic yet execution focused, hungry and passionate about e-commerce, experienced, and entrepreneurial leader with a strong work ethic? If yes, this opportunity will appeal to you. The ideal candidate will be enthusiastic about managing challenging projects across multiple teams and locations. We are looking for a Business Analyst who shares Amazon's passion for the customer\u2014someone who understands the Engineering and Business both. This role requires an individual with excellent understanding of SQL and query development, good business acumen and the ability to work with business, program and product teams. The succes"
  }
 ]
