@@ -1,5 +1,112 @@
 [
  {
+  "id": "adz-6018755552",
+  "title": "Data Analyst (Power BI & Azure Databricks)",
+  "company": "Bridgestone Americas",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018755552?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798077784,
+  "score": 58,
+  "skills": [
+   "Power BI",
+   "Dashboards"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Overview We are seeking a motivated and detail-oriented Data Analyst specialized in Business Intelligence tools (preferable Power BI) and Azure Databricks. The ideal candidate will play a key role in data quality monitoring, data analysis, dashboard creation and maintenance. Key Responsibilities Data Visualization: Create visually appealing and interactive dashboards (e.g. Power BI) that provide actionable insights. Dashboard Maintenance: Maintain and continuously enhance existing dashboards th\u2026"
+ },
+ {
+  "id": "adz-6018610255",
+  "title": "Operational Risk Review Audit Coordinator",
+  "company": "U.S. Bank",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018610255?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798065767,
+  "score": 32,
+  "skills": [
+   "Excel"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At U.S. Bancorp India, we\u2019re on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at\u2014all from Day One. Job Description U.S. Bank is seeking an Operational Risk Review (ORR) Audit Coordinator respo\u2026"
+ },
+ {
+  "id": "adz-6018601766",
+  "title": "Business Analytics Consultant",
+  "company": "Black Box",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018601766?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798065346,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Description Business Analytics Consultant \u2013 Enterprise Intelligence & AI Experience: 5\u20137 Years Department: Business Intelligence Center of Excellence (BI CoE) Preferred Industry: IT Services / System Integration / MNC Role Overview We are looking for a business-savvy, hands-on Analytics Consultant who can bridge business requirements and technology to deliver meaningful enterprise insights. The organization has recently migrated to Microsoft Fabric using Medallion Architecture and is now focuse\u2026"
+ },
+ {
+  "id": "adz-6018594563",
+  "title": "Data Analyst - Operations",
+  "company": "the Company",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018594563?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798065094,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "About the Company Loop Health is India\u2019s first Health Assurance company, founded in 2018, that combines group health insurance with unlimited primary care, preventive healthcare, and wellness services. Serving over 750,000 members across 1,000 companies, Loop leverages technology and an in-house medical team to deliver holistic, people-centric healthcare. Job Summary The Endorsement and Enrolment Executive will be responsible for timely and accurate processing of enrolments, endorsements, and r\u2026"
+ },
+ {
+  "id": "adz-6018592889",
+  "title": "Reporting Application Developer",
+  "company": "Black Box",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018592889?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798064985,
+  "score": 56,
+  "skills": [
+   "Power BI",
+   "DAX",
+   "KPI",
+   "Dashboards",
+   "Data modeling"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Description Key Responsibilities Power BI & Reporting Development Design, develop, and maintain interactive Power BI dashboards and data models for business and executive audiences. Build DAX measures, calculated columns, and KPI logic; implement Row-Level Security (RLS) and report governance policies. Publish and manage reports via Power BI Service, including workspace management, scheduled refresh, and deployment pipelines. Develop SSRS paginated reports for operational or regulatory use case\u2026"
+ },
+ {
+  "id": "adz-6018589925",
+  "title": "Advanced Data Analyst",
+  "company": "Honeywell",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018589925?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798064821,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Description When you join Honeywell, you become a member of our global team of thinkers, innovators, dreamers, and doers who make the things that make the future. That means changing the way we keep our buildings smart and safe and driving automation with software embedded products. Working at Honeywell isn\u2019t just about developing cool things. That\u2019s why all our employees enjoy access to dynamic career opportunities across different fields and industries. We offer amazing opportunities for care\u2026"
+ },
+ {
   "id": "adz-6018583383",
   "title": "Product Analyst",
   "company": "Ford Motor",
@@ -14,6 +121,24 @@
   "salary": "",
   "logo": null,
   "desc": "Description Release and catalog service parts in support of inquiry resolution globally for all North America programs Analyze Engineering systems, 2D Technical drawings, Teamcenter data, Bill of Material (BOM), Marketing information & other reference data and material to determine the appropriate service part levels required for vehicle repair. Analyze current and past model engineering changes to determine service interchangeability between engineered parts. Prepare and maintain parts catalog\u2026"
+ },
+ {
+  "id": "adz-6018579850",
+  "title": "Data Analyst- Power BI Developer",
+  "company": "CAI",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6018579850?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798064449,
+  "score": 52,
+  "skills": [
+   "Power BI"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Data Analyst- Power BI Developer Req number: R9171 Employment type: Full time Worksite flexibility: Remote Who we are CAI is a global services firm with over 9,000 associates worldwide and a yearly revenue of $1.3 billion. We have over 40 years of excellence in uniting talent and technology to power the possible for our clients, colleagues, and communities. As a privately held company, we have the freedom and focus to do what is right\u2014whatever it takes. Our tailor-made solutions create lasting \u2026"
  },
  {
   "id": "adz-6018309755",
@@ -3050,417 +3175,5 @@
   "salary": "",
   "logo": null,
   "desc": "Description Join the Card Marketing Analytics team within Consumer and Community Banking Data and Analytics and help shape the strategy for Chase credit card marketing campaigns. You will have the opportunity to influence multi-million dollar marketing investment, deepen your analytics skillset, and collaborate with talented colleagues in a fast-paced environment that values innovation, strategic thinking, and measurable impact. As a Quant Analytics Analyst at JPMorganChase within the Card Data\u2026"
- },
- {
-  "id": "adz-6006931433",
-  "title": "Product Analyst",
-  "company": "Couchbase",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6006931433?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797459633,
-  "score": 37,
-  "skills": [],
-  "type": "",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Couchbase, the operational data platform for AI, empowers businesses to succeed by bringing data to life in new ways. Major market-leading companies rely on Couchbase for mission critical operational, analytical, mobile and AI workloads. Built to replace legacy infrastructure and fragmented data services, Couchbase empowers enterprises with a unified platform architected for performance, flexibility and global scale. With Couchbase, organizations bring their data to life, launching game\u2011changin\u2026"
- },
- {
-  "id": "adz-6006930874",
-  "title": "Power BI Developer",
-  "company": "CAI",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6006930874?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797459615,
-  "score": 52,
-  "skills": [
-   "Power BI"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Power BI Developer Req number: R9131 Employment type: Full time Worksite flexibility: Remote Who we are CAI is a global services firm with over 9,000 associates worldwide and a yearly revenue of $1.3 billion. We have over 40 years of excellence in uniting talent and technology to power the possible for our clients, colleagues, and communities. As a privately held company, we have the freedom and focus to do what is right\u2014whatever it takes. Our tailor-made solutions create lasting results across\u2026"
- },
- {
-  "id": "NUZBQUQ3c3licElxb01OMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa0ZNWDJoWWJVZHBlblV4UlZkTE0zbFBVMDlvV0d0SGJIRjVSQzFJY1VSTVIzRkVRMGhRYmpscmFWY3RjV3B2WnpaVlNWRnhRV1JCV1VZMGQxRkxiWEZaYm5SclZHZExYMUp1WW5aZlJYbG9NakZ2TVhsR1ZYZG9ZbFJLVlc1clVqRklPSFZGUzNwVFdsYzNhVkpyUW5abk0ybFNWRlppWWxsbFVuZExjREpTU1hGblRHNFNGMUJFWTJwaE5IVmlRemRpVVhkamMxQjVabGRFTmtGWkdpSkJTRTR3UlRkRmVYQXlZbTA1V0hwTmVURTFlRVpuWVVaVU1UWXpTV1pUWjNabjpiMmRhZmYyOQ",
-  "title": "Application Support Analyst III",
-  "company": "Labcorp",
-  "city": "Bengaluru",
-  "source": "Labcorp Careers",
-  "link": "https://careers.labcorp.com/application-support-analyst-iii/job/2639261",
-  "posted": 1797454800,
-  "score": 41,
-  "skills": [
-   "SQL",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_LEwoYeNodjHHom4MkxpTJ-Dgf7ZsVE1NrWj&s=0",
-  "desc": "Labcorp is seeking a Application Support Analyst-3 to join our team at Mumbai, with the flexibility of a hybrid work schedule! Job Responsibilities \u2022 Serve as the primary Level 1 support resource for the BLS Billing system and related PeopleSoft Finance applications. \u2022 Partner with business stakeholders to gather, analyze, document, and validate functional requirements within the Order-to-Cash process area. \u2022 Provide functional expertise in PeopleSoft Project Costing, Contracts, Billing, and Accounts Receivable modules. \u2022 Work closely with technical teams to translate business requirements into functional specifications and system solutions. \u2022 Support PeopleSoft Security administration activ"
- },
- {
-  "id": "NUZBQUQ3c3licElxb01OMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblZoVEdSNmRETkdiSE5hZVhkVVdIVkJVRXN3ZVRFeGRFRlljMFU1Y0VzM2RWY3dOMVpLY25Wc1JHaEZiRlptZERCYVJXRnFWa0l6WHpaa1dFdHBiRU00V0dKV1FqSjZkbEZsT0ZKRFFqQllZMlpQT1dSaWRFSk5NRE5QT1ZNelFWRlpUMjFQWDBaME9VMUlNakpqTW5wT1NtUlBkblpCT1d0d09ITkRjRXBGTVRSTlRHY1NGM1ZFWTJwaE5tWnVRalJsVTJoMlkxQnlVRkJPYzFGekdpSkJTRTR3UlRkR2FrbHBlbVJ0Y0dOTGJuZDRkQzB4ZDFRelVIcHllR0ptVXpGQjpiMmRhZmYyOQ",
-  "title": "Application Support Analyst III",
-  "company": "Labcorp",
-  "city": "Bengaluru",
-  "source": "Labcorp Careers",
-  "link": "https://careers.labcorp.com/application-support-analyst-iii/job/2639261",
-  "posted": 1797454800,
-  "score": 41,
-  "skills": [
-   "SQL",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_LEwoYeNodjHHom4MkxpTJ-Dgf7ZsVE1NrWj&s=0",
-  "desc": "Labcorp is seeking a Application Support Analyst-3 to join our team at Mumbai, with the flexibility of a hybrid work schedule! Job Responsibilities \u2022 Serve as the primary Level 1 support resource for the BLS Billing system and related PeopleSoft Finance applications. \u2022 Partner with business stakeholders to gather, analyze, document, and validate functional requirements within the Order-to-Cash process area. \u2022 Provide functional expertise in PeopleSoft Project Costing, Contracts, Billing, and Accounts Receivable modules. \u2022 Work closely with technical teams to translate business requirements into functional specifications and system solutions. \u2022 Support PeopleSoft Security administration activ"
- },
- {
-  "id": "adz-6006341645",
-  "title": "Data Analyst",
-  "company": "HiroJet",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6006341645?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797445454,
-  "score": 37,
-  "skills": [],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Role : Data Analyst Location : Bangalore ABOUT THE ROLE Join an Engineering company as a Data Analyst, where you will be part of a dynamic team committed to driving insights that influence business strategy. This role offers the opportunity to work on impactful projects within Supply Chain Management and Credit, contributing to high level decision-making. You will thrive in an environment that prioritizes data-driven methods and celebrates innovation, while also supporting your professional gro\u2026"
- },
- {
-  "id": "adz-6006341633",
-  "title": "Power BI developer",
-  "company": "Weekday AI",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6006341633?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797445454,
-  "score": 67,
-  "skills": [
-   "SQL",
-   "Power BI"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "This role is for one of Weekday\u2019s clients Salary range: Rs 1200000 - Rs 1800000 (ie INR 12 - 18 LPA) Min Experience: 5 years Location: Bengaluru JobType: full-time We are looking for an experienced and results-driven Power BI Developer with 5\u20138 years of experience in business intelligence, data analytics, and automation. The ideal candidate should have strong expertise in Power BI, SQL, Power Automate, Microsoft Fabric, and Databricks , with the ability to design, develop, and maintain scalable\u2026"
- },
- {
-  "id": "bGlua2VkaW46NDUwMzI1ODA1Mw",
-  "title": "CX Product Operations Analyst",
-  "company": "Ethos",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/cx-product-operations-analyst-at-ethos-4503258053",
-  "posted": 1797444000,
-  "score": 55,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "KPI",
-   "Dashboards"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQF9ItkuxDTzvA/company-logo_100_100/B56Zb5tJ7UH4AU-/0/1747946086359/ethoslife_logo?e=2147483647&v=beta&t=dtOtKYyBn3jknvrkzutkvOhmG6r7kd_dYyGUzXPmTys",
-  "desc": "About Ethos Ethos (Nasdaq: $LIFE) is a leading life insurance technology company on a mission to protect families by democratizing access to life insurance and empowering agents at scale. With its robust three-sided technology platform, Ethos is transforming the life insurance experience for consumers, agents, and carriers alike. Ethos offers instant, accessible products and a seamless online process that requires no medical exams and just a few health questions; it eliminates traditional barriers, making it easier than ever for everyone to protect their families. Ethos is redefining how life insurance is bought, sold, and underwritten. About The Role Product Operations builds the connective"
- },
- {
-  "id": "bGlua2VkaW46NDQ5NDkxMDQzNA",
-  "title": "AWM Management- CSG- Analyst- Bengaluru",
-  "company": "Goldman Sachs",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/awm-management-csg-analyst-bengaluru-at-goldman-sachs-4494910434",
-  "posted": 1797444000,
-  "score": 51,
-  "skills": [
-   "Power BI",
-   "Excel",
-   "KPI"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG9L7InIQVZrQ/company-logo_100_100/company-logo_100_100/0/1722506756452/goldman_sachs_logo?e=2147483647&v=beta&t=TCfSgMKsWXJ1qUaxkF0G0-bzDKXRcinQTwZXiniLlAw",
-  "desc": "About AWM JOB DESCRIPTION Goldman Sachs Asset & Wealth Management Division (\"AWM\") offers a broad product line consisting of all primary asset classes and maintains a global distribution platform designed to serve a diverse client base of institutions and individuals. Reporting to the Chief Financial Officer of AWM, the Finance team collaborates closely with senior management on projects impacting the growth and profitability of the division, as well as with the leadership of AWM\u2019s business units on specific financial issues and strategic initiatives. Responsibilities And Qualifications The role is part of the Client Solutions Group Finance team. The team is responsible for supporting the Cl"
- },
- {
-  "id": "NUZBQUQ3c3licElxb01OMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazlCYWtGdWQzWmtWalYzTUhCUVVsWm1OSEpqYkVkaGVVZGthSFZzZFRWVVdIZzNjVTVwY20wMk1ITlBPVFoyU0ZNeFptZzRSWFZCYTBaMVRWZ3dOQzB5ZWtKME9VdG9WbHBUYkdwMVdIRk9iVWQxVUhsc1JHWmZTVUUxTjFaclJ6UlFiazA1UTB4eWVHMURkRFIyYUZRd01raFJlbEpDY25OVVVXVkVSR00yYmpVdFFXb1NGelJhVldwaE5tMXlTRzl5YmpGelVWQmZVSFZCWjBGdkdpSkJTRTR3UlRkR2RGbFVMV3RTUVZvNVREVm5jWGhLUTNWM1ZHOUVVMU0wY2xCMzpiMmRhZmYyOQ",
-  "title": "Application Support Analyst III",
-  "company": "Labcorp",
-  "city": "Bengaluru",
-  "source": "Labcorp Careers",
-  "link": "https://careers.labcorp.com/application-support-analyst-iii/job/2639261",
-  "posted": 1797444000,
-  "score": 41,
-  "skills": [
-   "SQL",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_LEwoYeNodjHHom4MkxpTJ-Dgf7ZsVE1NrWj&s=0",
-  "desc": "Labcorp is seeking a Application Support Analyst-3 to join our team at Mumbai, with the flexibility of a hybrid work schedule! Job Responsibilities \u2022 Serve as the primary Level 1 support resource for the BLS Billing system and related PeopleSoft Finance applications. \u2022 Partner with business stakeholders to gather, analyze, document, and validate functional requirements within the Order-to-Cash process area. \u2022 Provide functional expertise in PeopleSoft Project Costing, Contracts, Billing, and Accounts Receivable modules. \u2022 Work closely with technical teams to translate business requirements into functional specifications and system solutions. \u2022 Support PeopleSoft Security administration activ"
- },
- {
-  "id": "bGlua2VkaW46NDQ4NzI0NzY3OA",
-  "title": "Data Analyst",
-  "company": "Ecolab",
-  "city": "Bengaluru East",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-at-ecolab-4487247678",
-  "posted": 1797444000,
-  "score": 75,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "DAX",
-   "Data modeling"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C560BAQH3EsOD1h7Tgg/company-logo_100_100/company-logo_100_100/0/1675088982273/ecolab_logo?e=2147483647&v=beta&t=SpYjPrKS-P3Gc4Uai-f_GzDw4TmfzdgNsx3EvmZQVnE",
-  "desc": "Responsibilities Provide expertise in PowerBi Analytics Create data models, advanced DAX calculations, and custom measures to support business analytics needs Create ELT flows, Data warehousing, Azure Data Pipelines Stay up to date with Power BI features and best practices. Innovate and be creative in your data analysis, problem solving and presentation of solutions Cross functional capabilities in various teams in Advance Analytics Handle outages or issues raised on Service now in the form of tickets / incidents Bi-monthly presentation on the concepts & new features which can be implemented in the day-to-day work. Qualifications At least 3-5 years\u2019 experience in data analytics along with UG"
- },
- {
-  "id": "bGlua2VkaW46NDUwMzIzMTUxMw",
-  "title": "Team Leader",
-  "company": "Bank of America",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/team-leader-at-bank-of-america-4503231513",
-  "posted": 1797440400,
-  "score": 31,
-  "skills": [
-   "SQL",
-   "Data cleaning"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQEL1rI2h3XGxg/company-logo_100_100/company-logo_100_100/0/1676325271208/bank_of_america_logo?e=2147483647&v=beta&t=eB9ITURV8Kb7BaN5HJmVlYSlxdBBNffnqiMvUycVxSY",
-  "desc": "Job Description: About Us* At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. Responsible Growth is how we run our company and how we deliver for our clients, teammates, communities and shareholders every day. One of the keys to driving Responsible Growth is being a great place to work for our teammates around the world. We\u2019re devoted to being a diverse and inclusive workplace for everyone. We hire individuals with a broad range of backgrounds and experiences and invest heavily in our teammates and their families by offering competitive benefits to support their physical, emotional, and financial well-being. Bank o"
- },
- {
-  "id": "bGlua2VkaW46NDUwMjE1MzgzNQ",
-  "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4502153835",
-  "posted": 1797440400,
-  "score": 75,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "ETL",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai Id: 21211 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art technology and i"
- },
- {
-  "id": "bGlua2VkaW46NDUwMjE3NTA4Mw",
-  "title": "DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai)",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/dst-business-analyst-and-business-intelligence-developer-husky-guindy-chennai-at-husky-technologies-4502175083",
-  "posted": 1797440400,
-  "score": 73,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "DAX",
-   "Dashboards",
-   "Data modeling",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai) Id: 21660 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art tech"
- },
- {
-  "id": "bGlua2VkaW46NDQ5NDkwMjg0MQ",
-  "title": "Product Data Scientist",
-  "company": "Docusign",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/product-data-scientist-at-docusign-4494902841",
-  "posted": 1797440400,
-  "score": 59,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "ETL",
-   "Dashboards",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQFJh4R0ibULEg/company-logo_100_100/company-logo_100_100/0/1712837162469/docusign_logo?e=2147483647&v=beta&t=Y-f3Qq3iOXvWBwbXRkBZlDyiYso6ADqLFZ_f5hsk1i8",
-  "desc": "Company Overview Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people\u2019s lives. With intelligent agreement management, Docusign unleashes business-critical data that is trapped inside of documents. Until now, these were disconnected from business systems of record, costing businesses time, money, and opportunity. Using the Docusign AI-native IAM platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and contract lifecycle management (CLM). What you'll do Docusign's Product Data "
- },
- {
-  "id": "bGlua2VkaW46NDUwMzIzNDAxOQ",
-  "title": "CX Product Operations Analyst",
-  "company": "Ethos",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/cx-product-operations-analyst-at-ethos-4503234019",
-  "posted": 1797440400,
-  "score": 55,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "KPI",
-   "Dashboards"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQF9ItkuxDTzvA/company-logo_100_100/B56Zb5tJ7UH4AU-/0/1747946086359/ethoslife_logo?e=2147483647&v=beta&t=dtOtKYyBn3jknvrkzutkvOhmG6r7kd_dYyGUzXPmTys",
-  "desc": "About Ethos Ethos (Nasdaq: $LIFE) is a leading life insurance technology company on a mission to protect families by democratizing access to life insurance and empowering agents at scale. With its robust three-sided technology platform, Ethos is transforming the life insurance experience for consumers, agents, and carriers alike. Ethos offers instant, accessible products and a seamless online process that requires no medical exams and just a few health questions; it eliminates traditional barriers, making it easier than ever for everyone to protect their families. Ethos is redefining how life insurance is bought, sold, and underwritten. About the role Product Operations builds the connective"
- },
- {
-  "id": "X3g5ZWVybFJlcXZSZnp1UUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEYwYmtWRVNIQnBOWEpYVXpFd2JsTkxWVGd6ZVhveWEyOUlaMlJSYlRJeVYwTm1OVUU0Uld3eE5USkZPRGRFTVhKR2JYVjRSV2xQTlc1MFVVUmhNamxvUjNobkxWRm5TbWRLYmxwSGFXNXNZa1prWldZNGNHVXpTbWh2YlZwM1Z5MUZkVkZGVjBGU2N6ZE5SMmx3TkhsWlFVWTRSMkphYkdwZlRWaFlkV2szV21OUWRrWVNGMkZ3VldwaE5VTjZSVGxZV1RWT2IxQnlPRGN5T0VGSkdpSkJTRTR3UlRkR05qTk1TME5VWmsxVmFFb3hTMGhVT1hreVYyNVRZa2xtTTE5Qjo5YzcxMGIyZQ",
-  "title": "Benefit Data and Enrollment Analyst",
-  "company": "Greif",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/benefit-data-and-enrollment-analyst-at-greif-4503241247",
-  "posted": 1797440400,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXfHPbwHEBcVhSRsO46wcQnhhvjN_Sv6APV9w&s=0",
-  "desc": "Greif is a global leader in performance packaging located in 40 countries. The company delivers trusted, innovative, and tailored solutions that support some of the world's most in demand and fastest-growing industries. With a commitment to legendary customer service, operational excellence, and global sustainability, Greif packages life's essentials - and creates lasting value for its colleagues, customers, and other stakeholders. Learn more about the company's Customized Polymer, Sustainable Fiber, Durable Metal, and Integrated Solutions at www.greif.com and follow Greif on Instagram and LinkedIn. Our Vision To Be the Advantage That Helps Our Customers Win. Our Purpose Creating packaging s"
- },
- {
-  "id": "X3g5ZWVybFJlcXZSZnp1UUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3hVVjFkUGNqVnFkekJoWXpOeE9UUTVOMk5MUlRaeldHMUlNVk5TYWxOWWNVZHhiVVUwTVU1R2RUSk5SVGhVYkVzM2Iza3RSblExUTFoYVpGZHFXR1JuYUVNMGNTMTRWVUZ3VkRFdFlrSTNjVWRpWW1kbE9UbG5lV2N5YjNacGJGZzFjRWxKVEZsamJsbDJMVlJ6WkdSdGNYTndTREZNUnpOT2JuUnlTVmxVY0dneFEwOFNGMmhhVldwaE9GTTFSelJQZVRWUFZWQXRTVjlaYzFFMEdpSkJTRTR3UlRkSE5EWjNVakJQVTJWbk1razBTamRrUTBKdFdFcDBXbmQyVldsQjo5YzcxMGIyZQ",
-  "title": "Benefit Data and Enrollment Analyst",
-  "company": "Greif",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/benefit-data-and-enrollment-analyst-at-greif-4503241247",
-  "posted": 1797440400,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXfHPbwHEBcVhSRsO46wcQnhhvjN_Sv6APV9w&s=0",
-  "desc": "Greif is a global leader in performance packaging located in 40 countries. The company delivers trusted, innovative, and tailored solutions that support some of the world's most in demand and fastest-growing industries. With a commitment to legendary customer service, operational excellence, and global sustainability, Greif packages life's essentials - and creates lasting value for its colleagues, customers, and other stakeholders. Learn more about the company's Customized Polymer, Sustainable Fiber, Durable Metal, and Integrated Solutions at www.greif.com and follow Greif on Instagram and LinkedIn. Our Vision To Be the Advantage That Helps Our Customers Win. Our Purpose Creating packaging s"
- },
- {
-  "id": "X3g5ZWVybFJlcXZSZnp1UUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEJxVjNkd1dVMW9PRkp6UVY5NVRHNXpURXBRUjJOaExXNDJiRlZaWHpCd2FGQXRVbTExY0haTFJtdFdTbEZzU0drNE9IbGZPREo2UjJsR05teDZjWE0zTTNsa1RrOXBiVGxJTW0xaGIzQkpOMFZLZUY5RUxURkdSRlJrUTBwUVVFVmxZbGQwTm14V2NrMW1lV0ZFZG0wM05qbGlja1p4U2pndFNuaEdWV3BsTkRoVFZ6Y1NGelUxVldwaFgyVk5TRTlZUzNkUVFWQjRYMHQ1T0ZGSkdpSkJTRTR3UlRkRmJ6bG5jRmhOU2tKVU5GaHRjRmxFV1Y4MVVWVjFiV1ozUVhSbjo5YzcxMGIyZQ",
-  "title": "Benefit Data and Enrollment Analyst",
-  "company": "Greif",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/benefit-data-and-enrollment-analyst-at-greif-4503241247",
-  "posted": 1797440400,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXfHPbwHEBcVhSRsO46wcQnhhvjN_Sv6APV9w&s=0",
-  "desc": "Greif is a global leader in performance packaging located in 40 countries. The company delivers trusted, innovative, and tailored solutions that support some of the world's most in demand and fastest-growing industries. With a commitment to legendary customer service, operational excellence, and global sustainability, Greif packages life's essentials - and creates lasting value for its colleagues, customers, and other stakeholders. Learn more about the company's Customized Polymer, Sustainable Fiber, Durable Metal, and Integrated Solutions at www.greif.com and follow Greif on Instagram and LinkedIn. Our Vision To Be the Advantage That Helps Our Customers Win. Our Purpose Creating packaging s"
- },
- {
-  "id": "X3g5ZWVybFJlcXZSZnp1UUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2t0VVhSNWJYWnBVa3MyYUVkeVNVaEZTV1JQYUVOclZWRkxUMFZVT1VOS1JVODFla0pCWkdGdVZFeGtSRzR4YTB0a1IxOXFRMjkyTURZeWJHSmpia3hpWm5KSFNUVkZibVZ3Y21ab1dpMTVkVkppTUd4TVZEVjFhRWhLVFhsNVFucG5keTFCYUdzNWVEWk1kbEpmVVZCQ1lqVlJXbUpDVlZwRmFIbHVaMlpuVTJvNGFIVVNGM0ptVldwaFgyNU9UMHhIZWpGelVWQjJUMVJRZVVGbkdpSkJTRTR3UlRkR1pHSkhhM0V3WmtvM2VXVlVPVXhUVkZkTFMzTTNjbXRUUkRSQjo5YzcxMGIyZQ",
-  "title": "Benefit Data and Enrollment Analyst",
-  "company": "Greif",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/benefit-data-and-enrollment-analyst-at-greif-4503241247",
-  "posted": 1797440400,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXfHPbwHEBcVhSRsO46wcQnhhvjN_Sv6APV9w&s=0",
-  "desc": "Greif is a global leader in performance packaging located in 40 countries. The company delivers trusted, innovative, and tailored solutions that support some of the world's most in demand and fastest-growing industries. With a commitment to legendary customer service, operational excellence, and global sustainability, Greif packages life's essentials - and creates lasting value for its colleagues, customers, and other stakeholders. Learn more about the company's Customized Polymer, Sustainable Fiber, Durable Metal, and Integrated Solutions at www.greif.com and follow Greif on Instagram and LinkedIn. Our Vision To Be the Advantage That Helps Our Customers Win. Our Purpose Creating packaging s"
- },
- {
-  "id": "b3J4VFdRUjRWVkcyNXpoVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblF4TmxodVdETlBTa1ZUUjFScmJsSklRMlF6VlZoV1JISjVjMWhVZVZJMFZHRjJiSGgxUVdJNFNFcElUVzlxTUdwNFVYVnFPWEZpTUcxamNqaG5UVzFDYUZSTVpVMVZWM0oxVDBNdGFXNWhabVZPWVdNNVRtZzNPWHBsU1dSMFUyVnFVbmt6UW1ZeE4wMWZkRFpOYkhGclpYWXRhVWRJUW05MmRubFZZVjlyVWpKYU1pMFNGekZmVldwaE9VOUdSalZxV1RWT2IxQnFTek4yZDFGSkdpSkJTRTR3UlRkSWMxRmtTMU54ZW1KU1FuY3pTMloyVlZaTGRDMVdNV2RHZGt0bjoyZTA5ZTc1MQ",
-  "title": "Business Analyst Market Risk & Credit Risk",
-  "company": "IBM",
-  "city": "Bengaluru",
-  "source": "Foundit",
-  "link": "https://www.foundit.in/job/business-analyst-market-risk-credit-risk-ibm-bengaluru-bangalore-70313706",
-  "posted": 1797440400,
-  "score": 57,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Excel"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQORF7mBhAVXWaRFsrtceplv5CCggAYyLmnJX1P&s=0",
-  "desc": "Hello All Greetings From Tesslogs We are looking for an experienced Business Analyst with strong expertise in both Market Risk and Credit Risk, preferably within commodity trading, energy trading, or financial risk management environments. Client: IBM Experience: 7+years Location: Banglore Notice period: 30days/Immediate Key Skills & Requirements 1. Market Risk Management \u2022 Strong understanding of Market Risk functions, processes, and methodologies. \u2022 Knowledge of commodity derivatives and commodity price curves. \u2022 Understanding of key Market Risk metrics: \u2022 Value at Risk (VaR). \u2022 Stress Testing and Scenario Analysis. \u2022 Sensitivity Analysis and Risk Exposure. \u2022 P&L Reporting and Risk Attribu"
- },
- {
-  "id": "X3g5ZWVybFJlcXZSZnp1UUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakpxWlhsdVVVaHpXRUV4WkUwd1RFOWZOaTAzVTA0NFUxTk1ibm8zVXpSaVEyeGhSVEppT1hWemNXNVVZVFl5VG04MmJUVmhaVVphWjFWQkxVNTRUazFyWkZKalZVWXhTR3RXYXpGS01XeEZRMUJrVm1kTE5WcDViVkZPWm5SUk1USktiR1J4VVV4RlpITjZaSEZqWDJwTU9YVlFhSE56YjNsS2VqWnVUVmxVWldOaWQzUVNGMDUyV1dwaFgzVllTVTl0YTNGMGMxQXpObDl6ZDBGM0dpSkJTRTR3UlRkSWEzTTBOMmRyU1VGeGFYQnhkMnQxUm0xdFgwdFpVMmRuVG5GQjo5YzcxMGIyZQ",
-  "title": "Benefit Data and Enrollment Analyst",
-  "company": "Greif",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/benefit-data-and-enrollment-analyst-at-greif-4503241247",
-  "posted": 1797440400,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCXfHPbwHEBcVhSRsO46wcQnhhvjN_Sv6APV9w&s=0",
-  "desc": "Greif is a global leader in performance packaging located in 40 countries. The company delivers trusted, innovative, and tailored solutions that support some of the world's most in demand and fastest-growing industries. With a commitment to legendary customer service, operational excellence, and global sustainability, Greif packages life's essentials - and creates lasting value for its colleagues, customers, and other stakeholders. Learn more about the company's Customized Polymer, Sustainable Fiber, Durable Metal, and Integrated Solutions at www.greif.com and follow Greif on Instagram and LinkedIn. Our Vision To Be the Advantage That Helps Our Customers Win. Our Purpose Creating packaging s"
  }
 ]
