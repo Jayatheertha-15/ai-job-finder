@@ -1,5 +1,55 @@
 [
  {
+  "id": "adz-6017994173",
+  "title": "Advanced Data Analyst",
+  "company": "Honeywell Technologies",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6017994173?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798030241,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "When you join Honeywell, you become a member of our global team of thinkers, innovators, dreamers, and doers who make the things that make the future. That means changing the way we keep our buildings smart and safe and driving automation with software embedded products. Working at Honeywell isn't just about developing cool things. That's why all our employees enjoy access to dynamic career opportunities across different fields and industries. We offer amazing opportunities for career growth wi\u2026"
+ },
+ {
+  "id": "adz-6017994158",
+  "title": "Advanced Data Analyst",
+  "company": "Honeywell Technologies",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6017994158?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798030241,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Advanced Data Analyst | GBS Finance Transformation & Analytics The future is what you make it. When you join Honeywell Technologies, you become a member of our global team of thinkers, innovators, dreamers, and doers who make the things that make the future. That means changing the way we fly, fueling jets in an eco-friendly way, keeping buildings smart and safe and even making it possible to breathe on Mars. Working at Honeywell isn't just about developing cool things. That's why all of our em\u2026"
+ },
+ {
+  "id": "adz-6017850976",
+  "title": "Microsoft Power Platform Developer (Power BI, Power Apps & Power Automate)",
+  "company": "GeekSoft Consulting",
+  "city": "Richmond Town, Bangalore",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6017850976?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798022177,
+  "score": 52,
+  "skills": [
+   "Power BI"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Help design, build and continuously improve the clients online platform. Research, suggest and implement new technology solutions following best practices/standards. Take responsibility for the resiliency and availability of different products. Be a productive member of the team. Requirements Strong experience with Microsoft Power Platform, including Power Apps, Power Automate, and Power BI. Hands-on experience developing Canvas Apps and Model-Driven Apps. Experience designing and implementing \u2026"
+ },
+ {
   "id": "adz-6017337384",
   "title": "Advanced Data Analyst",
   "company": "Honeywell",
@@ -4607,386 +4657,5 @@
   "salary": "",
   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHrmtBADM8iSPnF2-xYD1ZvGeN3CAz_IqaY54v&s=0",
   "desc": "About Kinaxis Are you looking to join an innovative, market-leading company where you can truly elevate your career? At Kinaxis we are serious about culture, we are serious about technology, we are serious about customers, and we are serious about not taking ourselves too seriously. If you are looking to be part of an incredible growth story, then we might just be the place for you! In 1984, we started out as a team of three engineers. Today, we have grown to become a global organization with over 2000 employees around the world, 6 global office and a best-in-class HQ in Ottawa, Canada. As winners of several Top Employer awards globally, we are proud to work with our customers and employees "
- },
- {
-  "id": "bGlua2VkaW46NDUwMTg5OTYyMw",
-  "title": "Data Analyst",
-  "company": "Huvellor",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-at-huvellor-4501899623",
-  "posted": 1797408000,
-  "score": 71,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "Dashboards"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQFmecVg3HT5Pg/company-logo_100_100/B56Ztt3k6uK8AQ-/0/1767074844863?e=2147483647&v=beta&t=Fqzf5b8w9lHx9Klp5N_0Wzspuh4WVxXbT-vLELzVdUA",
-  "desc": "Company Description Huvellor is a premium HR and Strategic Hiring Partner that partners with organizations to build high-performing, future-ready teams through precision hiring and strategic talent solutions. Acting as an extended HR arm, Huvellor helps businesses align hiring decisions with culture, capabilities, and long-term growth goals. Its approach blends strategic hiring, deep role clarity, and culture-fit assessment, ensuring every hire creates meaningful value beyond immediate needs. Huvellor supports startups, growth-stage companies, and established organizations with transparent, insight-driven talent decisions that strengthen teams and leadership pipelines. Guided by the belief t"
- },
- {
-  "id": "bGlua2VkaW46NDUwMjEzOTAyOQ",
-  "title": "Data Engineer",
-  "company": "techcarrot",
-  "city": "Greater Chennai Area",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-engineer-at-techcarrot-4502139029",
-  "posted": 1797408000,
-  "score": 55,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "ETL",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQG3nrsI8PZVvg/company-logo_100_100/company-logo_100_100/0/1711343513142/techcarrot_logo?e=2147483647&v=beta&t=nDD6ApU-tjoxJh9gna9lUHPJFs5EGYoyuTpL8-gD_CI",
-  "desc": "As a Data Engineer in our team, you will be responsible for assessing complex new data sources and quickly turning these into business insights. You also will support the implementation and integration of these new data sources into our Azure Data platform. Responsibilities: You are detailed reviewing and analyzing structured, semi-structured and unstructured data sources for quality, completeness, and business value. You design, architect, implement and test rapid prototypes that demonstrate value of the data and present them to diverse audiences. You participate in early state design and feature definition activities. Responsible for implementing robust data pipeline using Microsoft, Datab"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTg3ODgyMg",
-  "title": "Technical Research Analyst \u2013 Equity, Futures & Options",
-  "company": "One Paper",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/technical-research-analyst-%E2%80%93-equity-futures-options-at-one-paper-4501878822",
-  "posted": 1797404400,
-  "score": 37,
-  "skills": [],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHk-DZM31B6sA/company-logo_100_100/company-logo_100_100/0/1644302556076?e=2147483647&v=beta&t=uYqQvfGXw2n2Zc3VZtY2a-RHDJR5K4eQOsQaM8-vPjo",
-  "desc": "WE ARE HIRING | TECHNICAL RESEARCH ANALYST \u2013 EQUITY, FUTURES & OPTIONS Company: OnePaper Research Analysts Pvt. Ltd. Location: JP Nagar, Bengaluru Experience: Minimum 1+ Year in Intraday Trading Research & Recommendation Generation Work Mode: Full-Time | Work From Office Working Hours: 9:00 AM \u2013 6:00 PM \ud83d\udea8ELIGIBILITY CHECK \u2013 PLEASE READ BEFORE APPLYING THIS IS NOT A FRESHER, DATA ANALYST, BUSINESS ANALYST, MIS, OR GENERAL FINANCE POSITION. We are exclusively looking for experienced professionals who are already working in the Indian stock market research domain and have hands-on professional experience in generating intraday trading recommendations. PLEASE DO NOT APPLY IF: \u274c You are a fresher"
- },
- {
-  "id": "d2M2a2hDRjVkM0hhN2pUNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZak5uTkY5SmRIUkpPSHBYYUZFeGRWUkVSRmQyZEhocVpEaERhbmhJYzFkWldqWkdNME5yY0RSSlpWWk5YMW8wV2taaGRVSnFja3RmYUhobmRTMTZaRk5wV0hKQlJVSkhRMlJ3Y1daV1p6VTFja3cxZG1NeFgyMUhMVzVLUm0xbE9HRmtNRWRWUkc5bE5qTlhSbUpuY1Zab1RFUm9VMko1ZG1wVFprMTNTR2R5Y1RWVk9XWVNGMUZFWTJwaFgxaGFRUzFsYjJoMlkxQm9PSGxRYlVGTkdpSkJTRTR3UlRkSE1YZzFhVlExTTJ4VU4xVXpPWGx3VUd0Q2FVUjNTbnBNY2w5UjphM2ViODU3MA",
-  "title": "Operational Loss Data Analyst",
-  "company": "U.S. Bank",
-  "city": "Chennai",
-  "source": "Jobs | U.S. Bank",
-  "link": "https://usbank.jobs/chennai-ind/operational-loss-data-analyst/AFBC39A49540408FA33273F2D50793FA/job/",
-  "posted": 1797404400,
-  "score": 47,
-  "skills": [
-   "Excel"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQIChU_PUpjK8orcA_cdeUazmz8_6FsePbIKe9&s=0",
-  "desc": "At U.S. Bancorp India, we\u2019re on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at\u2014all from Day One. Job Description Partners with their assigned Line of Business, other Risk/Compliance/Audit (RCA) professionals, and RCA Managers to, depending on their function, create, implement, maintain, review or oversee an effective risk management framework. Participates in projects and/or activities th"
- },
- {
-  "id": "U0pkNDVwOUJRVkNJTTV1V0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWxhZEd4b1NUSnZUMHRVTkU5d05VUjNVRGxWZGpaT1gyRkdXbEZZY1hrd1JFRjNibmxpUkdsRVl6UndlalpyVVd4b1ZEUnFaM050YURaVGN6SnFabW96YkdJNU56bFpWMDAxU0UxeVV6WjBVbTEwUldoaGJXbEVkeTAzTUVGMU5FNDBWblpaWDJkTmJuaHJkR1pmZEVwQmREZHJjV0V3YkZWUWFHMXZMVWxPVFVwRWIyNFNGME01YTJsaE9USmFSR0p1YURKeWIxQnJYek5xTFZGRkdpSkJTRTR3UlRkR1oyOVpSbEUzYmt4TWFuQTBNbDlCU1hwYVdraGFjekpzUVRkbjpiZDM3OTg5ZA",
-  "title": "Clinical Data Analyst II",
-  "company": "Labcorp",
-  "city": "Bengaluru",
-  "source": "Labcorp Careers",
-  "link": "https://careers.labcorp.com/clinical-data-analyst-ii/job/2636699",
-  "posted": 1797400800,
-  "score": 51,
-  "skills": [
-   "Excel",
-   "Data cleaning"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_LEwoYeNodjHHom4MkxpTJ-Dgf7ZsVE1NrWj&s=0",
-  "desc": "Labcorp is seeking a Clinical Data Analyst II to join our team at Yeshwantpur in Bengaluru, Karnataka Work Schedule Rotational Shift PM: 02:00 PM \u2013 11:00 PM Night: 06:00PM - 03:00 AM The Clinical Data Analyst II is responsible for managing the end-to-end resolution of data discrepancies between clients (Sponsors, CROs, and Investigators) and Labcorp databases. This role partners closely with clients to understand their data management needs, develop and implement study-specific data cleaning strategies, perform data reconciliation activities, and ensure accurate and timely database updates. Serving as a primary point of contact for external clients, the Clinical Data Analyst II leads communi"
- },
- {
-  "id": "bGlua2VkaW46NDUwMzA0MDI0Mg",
-  "title": "Quant Analytics Analyst - Card Marketing",
-  "company": "JPMorganChase",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/quant-analytics-analyst-card-marketing-at-jpmorganchase-4503040242",
-  "posted": 1797400800,
-  "score": 71,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGxpntCyRgsuA/company-logo_100_100/company-logo_100_100/0/1718711710850/jpmorganchase_logo?e=2147483647&v=beta&t=kP6Xf9uye25nDGkk4RmP87zYyfNqaQWny7e5o3WyKhI",
-  "desc": "Job Description Join the Card Marketing Analytics team within Consumer and Community Banking Data and Analytics and help shape the strategy for Chase credit card marketing campaigns. You will have the opportunity to influence multi-million dollar marketing investment, deepen your analytics skillset, and collaborate with talented colleagues in a fast-paced environment that values innovation, strategic thinking, and measurable impact. As a Quant Analytics Analyst at JPMorganChase within the Card Data and Analytics team, you will translate customer behavioral data into insights that inform marketing strategies for digital channel acquisition. You will develop, plan, and execute analytical proje"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTg3OTUwNA",
-  "title": "DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai)",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/dst-business-analyst-and-business-intelligence-developer-husky-guindy-chennai-at-husky-technologies-4501879504",
-  "posted": 1797397200,
-  "score": 73,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "DAX",
-   "Dashboards",
-   "Data modeling",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: DST Business Analyst and Business Intelligence Developer - Husky (Guindy,Chennai) Id: 21660 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art tech"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTg4NjI2MQ",
-  "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
-  "company": "Husky Technologies",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/data-analyst-cloud-development-engineering-husky-india-chennai-at-husky-technologies-4501886261",
-  "posted": 1797397200,
-  "score": 75,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Python",
-   "ETL",
-   "Statistics"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHsvZ0ebIsc4w/company-logo_100_100/company-logo_100_100/0/1636124255401/husky_injection_molding_systems_logo?e=2147483647&v=beta&t=DOW-hRVyemixk1uzPur_5PLKICQw58KUNmIrpYtA4rk",
-  "desc": "Job Description Title: Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai Id: 21211 Type: FullTime Location: Chennai, India At Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible. Husky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art technology and i"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTg3ODMwMw",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797397200,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D560BAQERcjGQigYYIw/company-logo_100_100/B56ZhFJ_fZH0AQ-/0/1753506904657/rishabathri_it_consulting_logo?e=2147483647&v=beta&t=F8tieGU8IzdLPMIbmtu5SHRKdx8owIaTxQ40nCjodls",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "bGlua2VkaW46NDUwMTg4MzIzNQ",
-  "title": "Product Definition Analyst 3",
-  "company": "Amadeus",
-  "city": "Bengaluru",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/product-definition-analyst-3-at-amadeus-4501883235",
-  "posted": 1797397200,
-  "score": 37,
-  "skills": [
-   "Excel"
-  ],
-  "type": "Full-Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQG4fET5G1jx8w/company-logo_100_100/company-logo_100_100/0/1698053556150/amadeus_logo?e=2147483647&v=beta&t=9KQZUvxrvuBQU04wnuiW73aNaxlN6_8K2KMeIr3Tli4",
-  "desc": "Job Title Product Definition Analyst 3 Summary of the Role Join the Travel Distribution (TRD) Artificial Intelligence (AI) organization and help shape the next generation of AI-powered travel distribution products. As a Product Definition Analyst (PDA), you\u2019ll connect business and technical stakeholders, understand user and business needs, and translate them into clear product capabilities. You\u2019ll work closely with Product Management, Architecture, Engineering, and AI specialists to develop solutions that are valuable for users, aligned with business needs, and sustainable over time. In This Role You\u2019ll / Your Main Responsibilities Understand user and business needs: Collaborate with custome"
- },
- {
-  "id": "Z1hnU1pXbUlGZm0wVzRLdUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbm8wY0cxQ1ZGUmZSRkZGU1RKR01raGZhWEJmYVZOeGFVTnROVEl4YjE5WUxXb3hkM1oxTTNnMFRsbHJOalJxU25SeU5EWmphMWhzZDFKM1dUbE9RMDVmU1hKamJqRkdVRkpmZUdOcGMyVXdRbVl0WW5wblYxTXpaMFZtY2tsMGVHZEVlRzF4Tms5NFYyYzRjV0p1VjI1TlpHRnZabmhhY25kS1kzWTFWbXhKVTJ4Q1RuZ1NGMDFPYTJsaE5qTllRMHQ1VFhObFRWQnNZblZmTmxGTkdpSkJTRTR3UlRkSWJ6azBTa1ZJWnkxMGRFaEpSV0pWWVZGaGJtWXdkamxKVURCMzpmYzk1ZmFhZQ",
-  "title": "Fixed Assets Accounting & Reporting Analyst",
-  "company": "ABB Business Services Private Limited",
-  "city": "Bengaluru",
-  "source": "SimplyHired",
-  "link": "https://www.simplyhired.co.in/job/WfKpNtNYvDTH4uw81qAbT8GmnIPQyhr_5qR3bPTGwf1t0C2otZQxzg",
-  "posted": 1797397200,
-  "score": 37,
-  "skills": [],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIZNIwUpa6f9pH9qDDVx8MGJQq_M4GnzOImFlC&s=0",
-  "desc": "At ABB, we help industries run leaner and cleaner\u2014and every person here makes that happen. You\u2019ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This Position reports to: Junior Fixed Assets Team Lead - GA Your role and responsibilities (Mandatory) You will be working as Fixed Assets Analyst and will be reporting to Team Lead \u2013 Fixed Assets and will be a part of Bangalore, India. In this role you will be primarily responsible for leading a group or team focused on the complete, accurate, and timely completion of Fixed Assets Accounting & Reporting and related activities within the General Accounting (GA) team. En"
- },
- {
-  "id": "WVpTQUZaejlvdGVYTTBWSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEIwVHkxUFUwNUxNRTl0U1c1QllVMVBWa1V0T1VSNFltcHFOMHByWDA5akxXRlNNbGRoT0Y5RlpWbHNaelF4TjFsTFRUWlNTRWhGTWpCdE1GWXpaMnAyTTFZMFVsSlhRbVZMZVc5Vk5HOTBkR1JDUWtOZlRsZFFOamRwUlhkUmVUbEhURTUxWTFKcmIwOXJRVXQwZUVsTFNWaE9NMEprUjNkek1ubDJOemQ2YlZSSFNrb1NGMUZFWTJwaFgxaGFRUzFsYjJoMlkxQm9PSGxRYlVGTkdpSkJTRTR3UlRkR09IUXRUMXB4YWtWSk5GTkdMV2xQTWtSemVsbFFVRXN3YWpsMzpmZjQwMmE2Zg",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797397200,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPrjNks8IDvyxwMQ9BN0cjDWKDQ4twYklo2Zp0&s=0",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "WVpTQUZaejlvdGVYTTBWSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbk0wV2pBMGVFTmhkelJsUkVaNE5sVjJYMHhxZUdKRFFYcDBUbWM1YmpScU9VVXdjMjk1UVUxUVQwNTVPRGc0Y25SeVNpMUxYekZTZFRsdFdtaDBkWFF0ZERGMU1FMXdXR1ZRTkRWNGNqVkJaelZWWVVVMWJXVXlWbkF0UjJweVRVMHhiRTF3Y25aU1JteFBaelJZYTB4cVRXdFFMVGxYZVhCTU5IWTRUVXRoVTJFNVV6a1NGMXBFWTJwaFgzSjZRaTFtUm5oak9GQjRYMmxUTkZGUkdpSkJTRTR3UlRkRlNYbDVWVTl5WDBac2NtRkZTR3BHUlVsSmNtVldWamM0VDNWUjpmZjQwMmE2Zg",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797397200,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPrjNks8IDvyxwMQ9BN0cjDWKDQ4twYklo2Zp0&s=0",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "WVpTQUZaejlvdGVYTTBWSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEpKUWsxNFkzZDBjWFJsUlhkbWJYVXpiVEJhY0ZWVU0xaERSSEYyTXpoWU1rbGZkazVQTWxGQlNWOVJUamxvV1dOc09WVm1UalpWWWpWdU1GSTFTVFpqVTB0SGRXSkVaM1p4TW1aNmRVRXlkemN0ZGt0dk1YZFRObEJPY2t0dVVsUk5NSE53WWtOSlMyRndWbXhPZUVaS1pFWkRla3RaY1d3eVoxOXlhVVJWZEhoQ1JXVVNGM1pxWTJwaE9HcEpUazFxVURKeWIxQjBkQzAyYjBFMEdpSkJTRTR3UlRkR1pIcE1hemN4WHpoRlVYTmFYMVZ3WVhaWlVGRkliMWRwYUZSMzpmZjQwMmE2Zg",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797397200,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPrjNks8IDvyxwMQ9BN0cjDWKDQ4twYklo2Zp0&s=0",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "WVpTQUZaejlvdGVYTTBWSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2xzV2xKVmNGRkthWEJMVlhKb00wRndXVmRsYTJka1pUaE9abUY1VlZGdVNFNVFXa3BSV25KTk1FOHRMVlZoZW5sWUxVRkJjVTVoVFY5cVNVTndlWHBFV2xkRVdqY3dVRk0yZDFGUlMzb3dNMmx4YkRCMk56RklXRlZwTkUxcllXVlFhSFExWjAxbFEzVm9TbEZqZDFOYVprbDBiMlkyWlZjM1NXNUNjamROV0RGTFZtRVNGMGRPYTJsaE5IVjZSR1Z1U1RGbE9GQm5PVWR6ZDBGdkdpSkJTRTR3UlRkSVpWRXdMVmhLTFhReFJHeDBXVk0wVFVsdFlqSjRUM0ZMVURoMzpmZjQwMmE2Zg",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797393600,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPrjNks8IDvyxwMQ9BN0cjDWKDQ4twYklo2Zp0&s=0",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "WVpTQUZaejlvdGVYTTBWSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFZ0ZVRnM1FtRkRlRlY2WkZCb1EwZ3RhMWczWDJKR1NFWmxNRTlSVjNwMFl6bDVaVGt5VWtoNE0zWkJVM05oVDFkVVltTXRMVVpaZERKZlkyTkxSVnBxWldzNU1sQnlka2hIZHpabllsVkZia2hvZW5kTmRsVlVibGRJYlV4WGNXdGtaSG80TmxScmJFMW9UbmxWWjJocWFuTlFPVUk0Wlc5TVdFYzVSM1JYU1RZMmEzb1NGMDVPYTJsaE9IWnZTMUJsU3pWUFZWQm5TVTkwYzBGM0dpSkJTRTR3UlRkRlpUVkljRFJoY0c1U1duaHdVa1F3WjFGNWRDMWFOVlZzTkVKQjpmZjQwMmE2Zg",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797393600,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPrjNks8IDvyxwMQ9BN0cjDWKDQ4twYklo2Zp0&s=0",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "WVpTQUZaejlvdGVYTTBWSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTB6WWxSRWFXOHdUa3h1Y0V0R2J6Tk9jWFJpTkdWMlJIZGpWbFYzTlhWUGFqYzRObkp0U0ZCU00ydDRhVzFOVjI5MGNWTkNlaTEwY2kxRFJFMXdWbVpEVEhORFpGbEpZalJrVVROcmIwdFVlVVV3YVdvM1kyOWhaWFZSTm0xSk1qWlNUemxXVVdWck9UaHJhVzR0VGtsVlVuTlNaVXBSWkRabU5VY3RaalV0VDNKbFExb1NGMjFPYTJsaE5sQlVSRTVVTTNObFRWQjRPVEpyYjBGTkdpSkJTRTR3UlRkSE5ISmlaRUpwVGkwd1JXSkpORWhNTUVneWJWaFhkVGxOTVVKbjpmZjQwMmE2Zg",
-  "title": "Anaplan Analyst",
-  "company": "GreatHR Solutions",
-  "city": "Chennai",
-  "source": "LinkedIn",
-  "link": "https://in.linkedin.com/jobs/view/anaplan-analyst-at-greathr-solutions-4501878303",
-  "posted": 1797393600,
-  "score": 41,
-  "skills": [
-   "Excel",
-   "Dashboards"
-  ],
-  "type": "Full\u2013Time",
-  "exp": null,
-  "salary": "",
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPrjNks8IDvyxwMQ9BN0cjDWKDQ4twYklo2Zp0&s=0",
-  "desc": "Role Anaplan Analyst Experience Level 2-4 years Core Skills Accounting, Economics, Business Analytics, Data Analytics Work model Work from office - Chennai Shift Timings 1.00PM - 10.00PM IST About the Role We are looking for a proactive and detail-oriented Anaplan Analyst to manage end-to-end business and financial analysis processes. You will leverage your strong problem-solving skills to work with structured datasets, implement new technologies, and translate complex business needs into clearly documented solutions. Reports to : Director \u2013 Anaplan CoE What you will do \u2022 Manage, analyze, and organize structured datasets using Microsoft Excel ensuring the highest standards of data accuracy a"
- },
- {
-  "id": "adz-6005396350",
-  "title": "Healthcare Data Analyst",
-  "company": "Cognizant",
-  "city": "Chennai, Tamil Nadu",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6005396350?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797385318,
-  "score": 37,
-  "skills": [],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "We are seeking a highly skilled and experienced Healthcare Data Analyst to join our Intuitive Operations & Automation team. In this role, you will leverage your strong analytical and technical expertise, combined with deep domain knowledge of the U.S. healthcare ecosystem, to drive impactful insights. You will be instrumental in identifying and analyzing complex healthcare data patterns, contributing to payment integrity initiatives, and developing innovative solutions that enhance operational \u2026"
- },
- {
-  "id": "adz-6005396336",
-  "title": "DATA ANALYST L4",
-  "company": "Wipro",
-  "city": "Chennai, Tamil Nadu",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6005396336?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797385318,
-  "score": 43,
-  "skills": [
-   "Dashboards"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Job description: Job Description Role Purpose The purpose of this role is to interpret data and turn into information (reports, dashboards, interactive visualizations etc) which can offer ways to improve a business, thus affecting business decisions. \u034f Do 1. Managing the technical scope of the project in line with the requirements at all stages a. Gather information from various sources (data warehouses, database, data integration and modelling) and interpret patterns and trends b. Develop reco\u2026"
- },
- {
-  "id": "adz-6005396332",
-  "title": "Data Engineer",
-  "company": "Chalhoub Group",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6005396332?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797385318,
-  "score": 32,
-  "skills": [
-   "Excel"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "INSPIRE | EXHILARATE | DELIGHT Chalhoub Group\u2019s Capability Hub is our technology and innovation hub set up with the vision to unite exceptional talent to build technology and capabilities that elevate luxury experiences and define the future of luxury retail. For over seven decades, Chalhoub Group has been a partner and creator of luxury experiences in the Middle East. In its pursuit to excel as a hybrid luxury retailer, the Group has curated a portfolio of over 10 owned brands and strengthened\u2026"
  }
 ]
