@@ -869,26 +869,5 @@
   "salary": "",
   "logo": null,
   "desc": "The Data/Information Mgt Analyst 2 is a developing professional role. Applies specialty area knowledge in monitoring, assessing, analyzing and/or evaluating processes and data. Identifies policy gaps and formulates policies. Interprets data and makes recommendations. Researches and interprets factual information. Identifies inconsistencies in data or results, defines business issues and formulates recommendations on policies, procedures or practices. Integrates established disciplinary knowledg\u2026"
- },
- {
-  "id": "adz-6010058487",
-  "title": "Data Analyst",
-  "company": "Acme Services Private Limited",
-  "city": "Richmond Town, Bangalore",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797640331,
-  "score": 79,
-  "skills": [
-   "SQL",
-   "Python",
-   "ETL",
-   "Data cleaning"
-  ],
-  "type": "",
-  "exp": null,
-  "salary": "INR 1,900,000 - 2,000,000 / year",
-  "logo": null,
-  "desc": "Job Description: Develop, maintain, and monitor data pipelines using Python and SQL. Perform ETL/ELT operations, including data extraction, transformation, and loading. Integrate data from multiple sources into databases and cloud platforms. Perform data cleansing, validation, and quality checks. Write and optimize SQL queries for efficient data processing. Monitor data workflows, identify failures, and troubleshoot pipeline issues. Automate repetitive data processing tasks using Python scripts\u2026"
  }
 ]
