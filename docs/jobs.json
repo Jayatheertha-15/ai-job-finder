@@ -1,5 +1,43 @@
 [
  {
+  "id": "adz-6021618639",
+  "title": "Consultant, Data Analytics & Reporting - Ag & Trading",
+  "company": "Cargill",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6021618639?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798290028,
+  "score": 49,
+  "skills": [
+   "Dashboards",
+   "Statistics"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Purpose and Impact The Consultant, Data & Analytics Reporting job is responsible for collecting, processing, and analyzing moderately complex datasets to generate actionable insights and builds detailed reports and dashboards using specifics tools. With limited supervision, this job collaborates with cross functional teams to ensure data accuracy and integrity performing data and statistical analysis using various programming languages. This job supports the effective presentation of data f\u2026"
+ },
+ {
+  "id": "adz-6021129122",
+  "title": "BI Developer",
+  "company": "Koch",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6021129122?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798252149,
+  "score": 38,
+  "skills": [
+   "Power BI",
+   "Data modeling"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Your Job We are looking for a BI Developer to help design, modernize, and optimize enterprise Business Intelligence solutions. In this role, you will serve as a Power BI Subject Matter Expert (SME), helping migrate and modernize reporting solutions while establishing scalable data models, reporting standards, governance, and performance best practices. You will work closely with business and technology teams to deliver reliable, high-performing analytics solutions that transform data into meani\u2026"
+ },
+ {
   "id": "adz-6020971439",
   "title": "Data Analyst - Sales MIS & CRM",
   "company": "Twin Health",
@@ -34,6 +72,24 @@
   "desc": " The role We're looking for a sharp, hungry analyst to join the data team at Headout. This is a foundational role, you'll work closely with senior analysts and leadership to build the reports, dashboards, and automations that power decisions across the company. Depending on where the need is greatest and where your strengths lie, you could find yourself working on growth and marketing analytics, product analytics, operations and supply-side problems, or a mix of all three. The common thread: yo\u2026"
  },
  {
+  "id": "adz-6020546293",
+  "title": "Operational Risk Review Audit Coordinator",
+  "company": "U.S. Bank",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6020546293?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798203231,
+  "score": 32,
+  "skills": [
+   "Excel"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One. Job Description U.S. Bank is seeking an Operational Risk Review (ORR) Audit Coordinator respo\u2026"
+ },
+ {
   "id": "adz-6020543699",
   "title": "Business Intelligence Engineer II, Worldwide Operations Security (WWOS), APAC S&LP",
   "company": "Amazon",
@@ -48,6 +104,22 @@
   "salary": "",
   "logo": null,
   "desc": "Description We are looking to hire an insightful, results-oriented Business Intelligence Engineer to produce and drive analysis for Worldwide Operations Security (WWOS) Team in Amazon. The mission of the WWOS team is to mitigate security and operational risks to the associates, data, physical assets & inventory. The WWOS team ensures smooth run of the day-to-day business operations by protecting against various threats and by managing security and loss prevention risks, thereby ensuring a safe \u2026"
+ },
+ {
+  "id": "adz-6020543674",
+  "title": "Business Intelligence Engineer, Risk and Compliance Solutions (RCS)",
+  "company": "Amazon",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6020543674?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798203000,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Description Have you ever thought about what it takes to keep the world's largest store safe and compliant across hundreds of millions of transactions? What would you do to help Amazon meet regulatory obligations across dozens of jurisdictions while protecting the experience of buyers, brands, and selling partners? How would you build data systems that turn compliance from a reactive checkpoint into a proactive, intelligence-led capability? We are seeking a Business Intelligence Engineer (BIE) \u2026"
  },
  {
   "id": "adz-6020540977",
