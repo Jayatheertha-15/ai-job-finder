@@ -1,5 +1,44 @@
 [
  {
+  "id": "adz-6022780501",
+  "title": "Data virtualization engineer",
+  "company": "VY SYSTEMS PRIVATE LIMITED",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6022780501?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798397806,
+  "score": 47,
+  "skills": [
+   "SQL",
+   "Python"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "INR 200,000 - 1,000,000 / year",
+  "logo": null,
+  "desc": "Job Title: Data Virtualization Engineer Experience: 4\u20137 Years Location: Hyderabad / Bangalore Budget: Up to 18 LPA Notice Period: December Joiners Mandatory Skills: Hands-on experience in Dremio and/or Starburst (Trino). Strong SQL and Query Optimization skills. Experience in Data Virtualization, Data Federation and Data Integration. Data Source Connectivity and Platform Administration. Linux / Unix. Good to Have: Python, Shell Scripting, Jenkins, Git, Kubernetes, Cloud, Apache Iceberg and Apac\u2026"
+ },
+ {
+  "id": "adz-6022780502",
+  "title": "Data Virtualization Engineer",
+  "company": "VY SYSTEMS PRIVATE LIMITED",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6022780502?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798397806,
+  "score": 53,
+  "skills": [
+   "Power BI",
+   "Python",
+   "Dashboards"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "INR 200,000 - 1,000,000 / year",
+  "logo": null,
+  "desc": "Job Description We are looking for an experienced Data Virtualization Engineer with strong expertise in Data Virtualization, Power BI and Python . The ideal candidate should have hands-on experience in data virtualization technologies, data integration, data federation, developing Python-based solutions and creating Power BI dashboards and reports. Key Responsibilities Design, develop and maintain data virtualization solutions. Work with data virtualization tools such as Denodo, Dremio or Starb\u2026"
+ },
+ {
   "id": "adz-6021618639",
   "title": "Consultant, Data Analytics & Reporting - Ag & Trading",
   "company": "Cargill",
