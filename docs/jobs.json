@@ -760,41 +760,5 @@
   "salary": "INR 2,500,000 - 3,500,000 / year",
   "logo": null,
   "desc": "About the role \u2013 We are seeking an experienced Azure Databricks Engineer to design, develop, and optimize data pipelines on the Azure platform. The role involves collaborating with data scientists and analysts to deliver scalable analytics solutions using Spark and Databricks. Key responsibilities Architect and implement end\u2011to\u2011end data pipelines in Azure Databricks using Python and Spark. Develop, test, and maintain SQL queries and data models for reporting and analytics. Optimize Spark jobs f\u2026"
- },
- {
-  "id": "adz-6012628143",
-  "title": "Reference Data Analyst",
-  "company": "JPMorganChase",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6012628143?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797806009,
-  "score": 37,
-  "skills": [],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Description Make your mark in a high-impact team\u2014grow your career while strengthening quality, controls, and client outcomes through continuous improvement. As a Digital Document Analyst within Digital Document Services, you will support initiatives by analyzing current-state processes, identifying gaps, and improving controls. You will partner with stakeholders to implement system, policy, and procedural enhancements that remediate recurring issues. You will help elevate reporting, quality, an\u2026"
- },
- {
-  "id": "adz-6012619728",
-  "title": "Analyst, YouTube Primary Research and Insights",
-  "company": "Google",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6012619728?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1797805654,
-  "score": 63,
-  "skills": [
-   "SQL",
-   "Python",
-   "Statistics"
-  ],
-  "type": "",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Minimum qualifications: Bachelor's degree in Engineering, Math, Quantitative Science, or a related technical field, or equivalent practical experience. 3 years of experience in statistical problem solving and analyzing data sets using SQL or comparable coding language (e.g. Python, R, Java, C++). 3 years of experience working in data analytics, consulting, data science, engineering, or a technical operations role. Experience utilizing AI productivity tools to streamline business or development \u2026"
  }
 ]
