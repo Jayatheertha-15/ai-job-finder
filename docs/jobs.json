@@ -1,5 +1,55 @@
 [
  {
+  "id": "adz-6024473813",
+  "title": "Data Analyst",
+  "company": "FE fundinfo",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6024473813?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798568887,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Join a global leader in investment fund data and technology where your analytical skills will directly contribute to delivering high-quality data solutions to clients across the financial services industry. This is an exciting opportunity to build your expertise in mutual fund data analysis while working with a diverse global team. You'll gain exposure to international asset management companies, develop valuable financial market knowledge, and play a key role in ensuring the accuracy and integ\u2026"
+ },
+ {
+  "id": "adz-6024471566",
+  "title": "Business Intelligence Engineer, WWGS GRIT",
+  "company": "ADCI - Karnataka",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6024471566?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798568286,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Ever wondered how data powers the grocery shopping experience for millions of customers? We're looking for a Business Intelligence Engineer who wants to own that answer. You'll build the analytics that help us decide what products go on the shelf, how they're priced, how customers find them, and what keeps them coming back. This isn't a role where you pull reports and wait \u2014 you'll partner directly with business leaders, define the metrics that matter, and deliver insights that change how we op\u2026"
+ },
+ {
+  "id": "adz-6023582040",
+  "title": "Python Automation Tester",
+  "company": "Kumaran Systems",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6023582040?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798482854,
+  "score": 32,
+  "skills": [
+   "Python"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "About Us Kumaran Systems: Engineering Future-Ready Transformations Since 1992, Kumaran Systems has been helping enterprises bridge the past and the future, reimagining legacy systems and embracing AI-led possibilities. With over 34 years of delivery excellence, we specialise in re-engineering core applications, driving cloud transformation, and building automation-first, GenAI-enabled ecosystems across the Banking and Financial Services, Insurance, Telecom, and Automotive sectors. We help organ\u2026"
+ },
+ {
   "id": "adz-6023578675",
   "title": "Business Intelligence Engineer",
   "company": "The Depository Trust & Clearing Corporation ",
