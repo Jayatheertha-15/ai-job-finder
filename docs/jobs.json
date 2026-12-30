@@ -1,5 +1,55 @@
 [
  {
+  "id": "adz-6025233083",
+  "title": "Procurement COE- Data Analyst",
+  "company": "GE Vernova",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6025233083?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798635262,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description Summary GE Vernova's Power Conversion & Storage business is at the forefront of the energy transition. We are seeking highly skilled Data Analyst to join our teams to design, develop, and deliver AI-driven solutions that improve efficiency and decision-making across our business. In this role, you will collaborate closely with domain experts and cross-functional teams to apply artificial intelligence, generative AI, and machine learning to real-world industrial challenges, helpi\u2026"
+ },
+ {
+  "id": "adz-6024788159",
+  "title": "Software Engineer, BI Platform",
+  "company": "Thomson Reuters",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6024788159?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798598054,
+  "score": 32,
+  "skills": [
+   "Power BI"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description We are looking for a motivated and technically skilled Software Engineer to join our BI Platform team within Data & Analytics. Key Responsibilities In this opportunity, you will: BI Platform Management: Support and maintain enterprise BI platforms, including Microsoft Power BI and Microsoft Fabric, ensuring platform reliability, performance, governance, and an optimal user experience. Technical Support: Troubleshoot platform-related issues, resolve user queries, and provide guid\u2026"
+ },
+ {
+  "id": "adz-6024476759",
+  "title": "Procurement Data Analyst",
+  "company": "Columbia Sportswear Company",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6024476759?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798569350,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Summary The Procurement Data Analyst supports Columbia Sportswear\u2019s global indirect procurement organization by ensuring the integrity and accuracy of procurement data. This role develops and maintains analytics tools and reporting solutions, providing actionable insights to category and sourcing teams for category planning and sourcing execution. The Analyst collaborates with procurement leadership and business stakeholders to enable data-driven decision making and continuous improvement in pr\u2026"
+ },
+ {
   "id": "adz-6024473813",
   "title": "Data Analyst",
   "company": "FE fundinfo",
@@ -720,23 +770,5 @@
   "salary": "",
   "logo": null,
   "desc": "Advanced Data Analyst | GBS Finance Transformation & Analytics The future is what you make it. When you join Honeywell Technologies, you become a member of our global team of thinkers, innovators, dreamers, and doers who make the things that make the future. That means changing the way we fly, fueling jets in an eco-friendly way, keeping buildings smart and safe and even making it possible to breathe on Mars. Working at Honeywell isn't just about developing cool things. That's why all of our em\u2026"
- },
- {
-  "id": "adz-6017850976",
-  "title": "Microsoft Power Platform Developer (Power BI, Power Apps & Power Automate)",
-  "company": "GeekSoft Consulting",
-  "city": "Richmond Town, Bangalore",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6017850976?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798022177,
-  "score": 52,
-  "skills": [
-   "Power BI"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Help design, build and continuously improve the clients online platform. Research, suggest and implement new technology solutions following best practices/standards. Take responsibility for the resiliency and availability of different products. Be a productive member of the team. Requirements Strong experience with Microsoft Power Platform, including Power Apps, Power Automate, and Power BI. Hands-on experience developing Canvas Apps and Model-Driven Apps. Experience designing and implementing \u2026"
  }
 ]
