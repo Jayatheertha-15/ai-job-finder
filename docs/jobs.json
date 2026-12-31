@@ -1,5 +1,114 @@
 [
  {
+  "id": "adz-6026248200",
+  "title": "Fraud Data Analyst - Rule Analytics & Optimization",
+  "company": "U.S. Bank",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6026248200?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798721837,
+  "score": 52,
+  "skills": [
+   "Excel"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One. Job Description Provides analytical support for the Bank's fraud rules and strategies by moni\u2026"
+ },
+ {
+  "id": "adz-6026248206",
+  "title": "Fraud Data Analyst - Performance & Strategic Analytics",
+  "company": "U.S. Bank",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6026248206?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798721837,
+  "score": 52,
+  "skills": [
+   "Excel"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "At U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One. Job Description Provides analytical support for enterprise fraud strategies through end-to-en\u2026"
+ },
+ {
+  "id": "adz-6026064314",
+  "title": "ETL DataStage Developer",
+  "company": "ascendion",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6026064314?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798711276,
+  "score": 38,
+  "skills": [
+   "SQL",
+   "ETL"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Title: ETL DataStage Developer Job Type: Full-Time Work Mode: Hybrid (2/3 Days Office) Location: Hyderabad, Bengaluru, Chennai, Pune, Vadodara Shift: 2 - 11 PM Experience: 5 - 11 Years About The Role We are seeking an experienced DataStage Developer with strong hands on expertise in IBM InfoSphere DataStage, IBM DB2, SQL, and enterprise data warehouse environments. The role involves designing, developing, enhancing, and supporting scalable ETL solutions while ensuring data integrity, perfor\u2026"
+ },
+ {
+  "id": "adz-6026064237",
+  "title": "GCP Big Query , SQL , Python",
+  "company": "Infosys Limited",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6026064237?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798711276,
+  "score": 53,
+  "skills": [
+   "SQL",
+   "Python",
+   "ETL"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description: We are looking for an experienced GCP Data Engineer with 5 8 years of experience in designing developing and optimizing cloud based data engineering solutions using Google Cloud Platform GCP Key Responsibilities: Design develop and maintain scalable data pipelines using GCP services Develop and optimize complex SQL queries in Google BigQuery Build data processing and transformation workflows using Python Implement ETL ELT processes for structured and semi structured data Perfor\u2026"
+ },
+ {
+  "id": "adz-6025881338",
+  "title": "BI/Data Analyst - Power Platform",
+  "company": "Eurofins GSC IT DC",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6025881338?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798681303,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description Data, Analytics, AI & Digital Solutions Specialist Experience: 7\u201310 Years Core Expertise: Data Analytics, Business Intelligence, AI, Application Development and Intelligent Automation Role Overview We are looking for a technology-driven professional with strong expertise in Data Analytics, Artificial Intelligence and Digital Solutions to support business functions and leadership in developing data-driven solutions, intelligent applications and actionable business insights. The i\u2026"
+ },
+ {
+  "id": "adz-6025881337",
+  "title": "Power BI Consultant (Power Apps and Automate)",
+  "company": "Eurofins GSC IT DC",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6025881337?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798681303,
+  "score": 52,
+  "skills": [
+   "Power BI"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description Data, Analytics, AI & Digital Solutions Specialist Experience: 7\u201310 Years Core Expertise: Data Analytics, Business Intelligence, AI, Application Development and Intelligent Automation Role Overview We are looking for a technology-driven professional with strong expertise in Data Analytics, Artificial Intelligence and Digital Solutions to support business functions and leadership in developing data-driven solutions, intelligent applications and actionable business insights. The i\u2026"
+ },
+ {
   "id": "adz-6025793150",
   "title": "Procurement COE- Data Analyst",
   "company": "GE Vernova",
@@ -599,40 +708,5 @@
   "salary": "",
   "logo": null,
   "desc": "Risk Analytics Consultant \u2013 Product & Valuation Control Analyst Location: Bengaluru, India Experience: 2 years Role Overview: Supports product and valuation control through risk analysis, review of valuation-related information and monitoring of control activities. Key Responsibilities Analyse product and valuation information to identify anomalies, trends and potential risk exposures. Support valuation control processes, reconciliations, reporting and investigation of exceptions. Prepare analy\u2026"
- },
- {
-  "id": "adz-6018755552",
-  "title": "Data Analyst (Power BI & Azure Databricks)",
-  "company": "Bridgestone Americas",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6018755552?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798077784,
-  "score": 58,
-  "skills": [
-   "Power BI",
-   "Dashboards"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Overview We are seeking a motivated and detail-oriented Data Analyst specialized in Business Intelligence tools (preferable Power BI) and Azure Databricks. The ideal candidate will play a key role in data quality monitoring, data analysis, dashboard creation and maintenance. Key Responsibilities Data Visualization: Create visually appealing and interactive dashboards (e.g. Power BI) that provide actionable insights. Dashboard Maintenance: Maintain and continuously enhance existing dashboards th\u2026"
- },
- {
-  "id": "adz-6018755491",
-  "title": "Product Analyst",
-  "company": "Ford Motor Company",
-  "city": "Chennai, Tamil Nadu",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6018755491?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798077783,
-  "score": 37,
-  "skills": [],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Release and catalog service parts in support of inquiry resolution globally for all North America programs Analyze Engineering systems, 2D Technical drawings, Teamcenter data, Bill of Material (BOM), Marketing information & other reference data and material to determine the appropriate service part levels required for vehicle repair. Analyze current and past model engineering changes to determine service interchangeability between engineered parts. Prepare and maintain parts catalogue informati\u2026"
  }
 ]
