@@ -1,5 +1,37 @@
 [
  {
+  "id": "adz-6027143131",
+  "title": "Associate Data Analyst",
+  "company": "TalentPro India HR Private Limited",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6027143131?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798797344,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "We are looking for a proactive and detail-oriented Associate \u2013 Data Analyst to support project management, coordination, reporting, and data analytics activities. The ideal candidate should have a basic understanding of project management practices, exposure to DevOps tools and processes, and strong organizational and communication skills. The role involves supporting project tracking, documentation, governance activities, team coordination, and ongoing data and analytics initiatives. Key Respo\u2026"
+ },
+ {
+  "id": "adz-6027066331",
+  "title": "Product Analyst",
+  "company": "NielsenIQ",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6027066331?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798789344,
+  "score": 37,
+  "skills": [],
+  "type": "",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Job Description As our company continues to grow, we are looking for qualified candidates to fill the role of Product Analyst reporting to a Product Manager on the Platforms \u2013 Product team. The Platform Product Leadership team is responsible for owning and delivering internal platform components and externally facing client applications. As a Product Analyst , you can expect to work with peers from Program, Technology, Sales Engineering, Operations, and Measurement leaders on a cross-functional\u2026"
+ },
+ {
   "id": "adz-6026659310",
   "title": "Fraud Data Analyst - Model Monitoring & Validation",
   "company": "U.S. Bank",
@@ -70,6 +102,26 @@
   "salary": "",
   "logo": null,
   "desc": "At U.S. Bancorp India, we\u2019re on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at\u2014all from Day One. Job Description Provides analytical support for the Bank\u2019s fraud rules and strategies by moni\u2026"
+ },
+ {
+  "id": "adz-6026573011",
+  "title": "Require a Data Analyst in Bangalore",
+  "company": "TestHiring",
+  "city": "Richmond Town, Bangalore",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6026573011?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798744270,
+  "score": 55,
+  "skills": [
+   "KPI",
+   "Dashboards",
+   "Data cleaning"
+  ],
+  "type": "",
+  "exp": null,
+  "salary": "INR 15,000 - 35,000 / year",
+  "logo": null,
+  "desc": "Collect, organize and analyze business data. Prepare reports and dashboards to track business performance. Identify trends, patterns and insights from large datasets. Use data analytics to support business decision-making. Work with cross-functional teams to understand data requirements. Monitor key performance indicators (KPIs). Perform data validation and ensure data accuracy. Provide actionable insights to improve business operations. Present analytical findings to management and stakeholder\u2026"
  },
  {
   "id": "adz-6026509885",
@@ -747,62 +799,5 @@
   "salary": "",
   "logo": null,
   "desc": "At Elanco (NYSE: ELAN) \u2013 it all starts with animals! As a global leader in animal health, we are dedicated to innovation and delivering products and services to prevent and treat disease in farm animals and pets. At Elanco, we are driven by our vision of Food and Companionship Enriching Life and our purpose \u2013 all to Go Beyond for Animals, Customers, Society and Our People. At Elanco, we pride ourselves on fostering a diverse and inclusive work environment. We believe that diversity is the drivi\u2026"
- },
- {
-  "id": "adz-6020191883",
-  "title": "Data Analyst Intern",
-  "company": "MTAB Technology Center P Ltd",
-  "city": "Jafferkhanpet, Chennai",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6020191883?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798167869,
-  "score": 37,
-  "skills": [],
-  "type": "Part Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "This is a remote position. Attention: It's mandatory to Click Here and Apply Are you eager to kickstart your career in data analysis? Apply for the Abhyaz Internships at MTC! We are seeking analytical and dynamic individuals who are passionate about working with data and making informed decisions. If you have a keen eye for detail and enjoy working with complex datasets, then this internship is perfect for you. Core Functional Responsibilities: Understand the business scenario Work with heads o\u2026"
- },
- {
-  "id": "adz-6020185262",
-  "title": "Data Analyst 2",
-  "company": "Comcast",
-  "city": "Chennai, Tamil Nadu",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6020185262?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798165702,
-  "score": 37,
-  "skills": [],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Comcast brings together the best in media and technology. We drive innovation to create the world's best entertainment and online experiences. As a Fortune 50 leader, we set the pace in a variety of innovative and fascinating businesses and create career opportunities across a wide range of locations and disciplines. We are at the forefront of change and move at an amazing pace, thanks to our remarkable people, who bring cutting-edge products and services to life for millions of customers every\u2026"
- },
- {
-  "id": "adz-6020154435",
-  "title": "Data Engineer - PBI Developer",
-  "company": "Trigent Software Private Limited",
-  "city": "Adugodi, Bangalore",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6020154435?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798158829,
-  "score": 77,
-  "skills": [
-   "SQL",
-   "Power BI",
-   "Excel",
-   "DAX",
-   "Power Query",
-   "ETL",
-   "Dashboards",
-   "Data modeling"
-  ],
-  "type": "",
-  "exp": null,
-  "salary": "INR 100,000 - 2,500,000 / year",
-  "logo": null,
-  "desc": "Curated JD: Is this a pure play technical/techno functional role?: Technical role. Specific contribution expected from the role: Develop and maintain Power BI dashboards and reports using Power BI Service, with strong expertise in data visualization and DAX. Design robust Star Schema/Snowflake Schema data models and build data transformation/ETL solutions using Power Query (M) and Dataflows, leveraging SQL. Work with SQL Server, Oracle, and MySQL, while using Excel, Azure DevOps, and Git for an\u2026"
  }
 ]
