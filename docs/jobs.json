@@ -1,5 +1,39 @@
 [
  {
+  "id": "adz-6027969711",
+  "title": "Product Analyst",
+  "company": "NielsenIQ",
+  "city": "Chennai, Tamil Nadu",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6027969711?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798828127,
+  "score": 37,
+  "skills": [],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Company Description Job Description As our company continues to grow, we are looking for qualified candidates to fill the role of Product Analyst reporting to a Product Manager on the Platforms \u2013 Product team. The Platform Product Leadership team is responsible for owning and delivering internal platform components and externally facing client applications. As a Product Analyst , you can expect to work with peers from Program, Technology, Sales Engineering, Operations, and Measurement leaders o\u2026"
+ },
+ {
+  "id": "adz-6027956685",
+  "title": "Risk Analyst, Relay Product Excellence",
+  "company": "ADCI - Karnataka",
+  "city": "Bangalore, Karnataka",
+  "source": "Adzuna",
+  "link": "https://www.adzuna.in/details/6027956685?utm_medium=api&utm_source=adbb38f3",
+  "posted": 1798827562,
+  "score": 33,
+  "skills": [
+   "Dashboards"
+  ],
+  "type": "Full Time",
+  "exp": null,
+  "salary": "",
+  "logo": null,
+  "desc": "Amazon - Middle Mile is seeking a Risk Specialist to assist with identity verification and fraud mitigation for daily freight movements flowing into and out of our North American fulfillment centers and our associated fulfillment network. This is an exciting opportunity to join a new team in a huge growth area for Amazon. Amazon is looking for a Risk Specialist to work with large scale data, building deep dive reports, dynamic visualizations and dashboards for end-user consumption. Moreover, th\u2026"
+ },
+ {
   "id": "adz-6027143246",
   "title": "Power BI Admin",
   "company": "Infosys Limited",
@@ -661,24 +695,5 @@
   "salary": "",
   "logo": null,
   "desc": "Data Engineer - Big Data Technologies (Hadoop, SQL & Data Warehousing) Job Overview We are seeking a skilled and motivated Data Engineer with 3-8 years of experience in Big Data technologies, data warehousing, and enterprise data engineering solutions. The ideal candidate will have strong technical expertise in Hadoop ecosystem technologies, SQL, data integration, and data quality, along with a good understanding of banking and financial services. The role involves designing, developing, optimi\u2026"
- },
- {
-  "id": "adz-6021129122",
-  "title": "BI Developer",
-  "company": "Koch",
-  "city": "Bangalore, Karnataka",
-  "source": "Adzuna",
-  "link": "https://www.adzuna.in/details/6021129122?utm_medium=api&utm_source=adbb38f3",
-  "posted": 1798252149,
-  "score": 38,
-  "skills": [
-   "Power BI",
-   "Data modeling"
-  ],
-  "type": "Full Time",
-  "exp": null,
-  "salary": "",
-  "logo": null,
-  "desc": "Your Job We are looking for a BI Developer to help design, modernize, and optimize enterprise Business Intelligence solutions. In this role, you will serve as a Power BI Subject Matter Expert (SME), helping migrate and modernize reporting solutions while establishing scalable data models, reporting standards, governance, and performance best practices. You will work closely with business and technology teams to deliver reliable, high-performing analytics solutions that transform data into meani\u2026"
  }
 ]
